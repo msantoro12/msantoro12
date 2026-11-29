@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "days": 5,
-  "commitsToday": 8,
-  "commitsInWindow": 147,
-  "headline": "8 commits today",
-  "prose": "**Sat 28 Nov** — One release merge into Agent Templates, plus six commits to a `[REDACTED]` repo, five of them docs. A quiet landing day: tidying, not starting.\n\n**Fri 27 Nov** — starrupture-ci took eight changes: server-side version map checks, name-check row drops, a rehearsal of the mapped build that alerts on holds. Agent Templates merged five releases. A `[REDACTED]` repo saw eight commits, mostly one type.\n\n**Thu 26 Nov** — Agent Templates merged four releases and starrupture-ci kept its client checks off live data. A single `[REDACTED]` chore commit. Maintenance day, nothing new started.\n\n**Wed 25 Nov** — starrupture-ci got seven changes around the mod index: intake checks, thumbnail key checks, and a switched-off automatic publish. Two Agent Templates releases merged. One `[REDACTED]` chore commit.\n\n**Tue 24 Nov** — The big one. StarRupture-ModLoader, ServerUtility, SDK, BetterCheats and starrupture-ci moved together: a plugin catalog, declared features, and an in-game admin client. Agent Templates and GSS Stats shipped releases alongside."
+  "commitsToday": 2,
+  "commitsInWindow": 49,
+  "headline": "2 commits today",
+  "prose": "**Sun 29 Nov** — One release merged into Agent Templates. Nothing else on the log; a day for letting it settle.\n\n**Sat 28 Nov** — Three more Agent Templates release merges. `[REDACTED]` added seven commits, mostly docs, plus one more chore. Maintenance cadence, not new construction.\n\n**Fri 27 Nov** — starrupture-ci took eight changes: gating the server version map before signing, alerting on listed server functions with no row, scanning with a newer loader. Five Agent Templates release merges; `[REDACTED]` logged eight commits.\n\n**Thu 26 Nov** — One starrupture-ci fix keeping test_autopilot client checks off live data, four Agent Templates release merges, and a single chore commit in `[REDACTED]`. Housekeeping, mostly.\n\n**Wed 25 Nov** — starrupture-ci got seven changes, mostly mod index validation: loader ref gating, thumbnail key checks, a static intake check, and an automatic live publish left switched off. Two Agent Templates release merges; one chore in `[REDACTED]`."
 }

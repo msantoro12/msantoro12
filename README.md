@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Sat 28 Nov** — One release merge into Agent Templates, plus six commits to a `[REDACTED]` repo, five of them docs. A quiet landing day: tidying, not starting.
+**Sun 29 Nov** — One release merged into Agent Templates. Nothing else on the log; a day for letting it settle.
 
-**Fri 27 Nov** — starrupture-ci took eight changes: server-side version map checks, name-check row drops, a rehearsal of the mapped build that alerts on holds. Agent Templates merged five releases. A `[REDACTED]` repo saw eight commits, mostly one type.
+**Sat 28 Nov** — Three more Agent Templates release merges. `[REDACTED]` added seven commits, mostly docs, plus one more chore. Maintenance cadence, not new construction.
 
-**Thu 26 Nov** — Agent Templates merged four releases and starrupture-ci kept its client checks off live data. A single `[REDACTED]` chore commit. Maintenance day, nothing new started.
+**Fri 27 Nov** — starrupture-ci took eight changes: gating the server version map before signing, alerting on listed server functions with no row, scanning with a newer loader. Five Agent Templates release merges; `[REDACTED]` logged eight commits.
 
-**Wed 25 Nov** — starrupture-ci got seven changes around the mod index: intake checks, thumbnail key checks, and a switched-off automatic publish. Two Agent Templates releases merged. One `[REDACTED]` chore commit.
+**Thu 26 Nov** — One starrupture-ci fix keeping test_autopilot client checks off live data, four Agent Templates release merges, and a single chore commit in `[REDACTED]`. Housekeeping, mostly.
 
-**Tue 24 Nov** — The big one. StarRupture-ModLoader, ServerUtility, SDK, BetterCheats and starrupture-ci moved together: a plugin catalog, declared features, and an in-game admin client. Agent Templates and GSS Stats shipped releases alongside.
+**Wed 25 Nov** — starrupture-ci got seven changes, mostly mod index validation: loader ref gating, thumbnail key checks, a static intake check, and an automatic live publish left switched off. Two Agent Templates release merges; one chore in `[REDACTED]`.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 released products, contribute a commit count and nothing else, so it has no idea what
