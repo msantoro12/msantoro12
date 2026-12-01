@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Sun 29 Nov** — One release merged into Agent Templates. Nothing else on the log; a day for letting it settle.
+**Mon 30 Nov** — No commits. The repositories were left to their own devices and kept their own counsel.
 
-**Sat 28 Nov** — Three more Agent Templates release merges. `[REDACTED]` added seven commits, mostly docs, plus one more chore. Maintenance cadence, not new construction.
+**Sun 29 Nov** — One release merge in Agent Templates, and a single chore commit in `[REDACTED]`. A day of keeping things moving rather than starting anything.
 
-**Fri 27 Nov** — starrupture-ci took eight changes: gating the server version map before signing, alerting on listed server functions with no row, scanning with a newer loader. Five Agent Templates release merges; `[REDACTED]` logged eight commits.
+**Sat 28 Nov** — Three more Agent Templates release merges. In `[REDACTED]`, six commits weighted toward docs, plus one chore. Mostly landing and writing things down.
 
-**Thu 26 Nov** — One starrupture-ci fix keeping test_autopilot client checks off live data, four Agent Templates release merges, and a single chore commit in `[REDACTED]`. Housekeeping, mostly.
+**Fri 27 Nov** — Eight changes to starrupture-ci hardening the server version map: name-check scan, alerts on listed functions with no row, a gate on the map. Five Agent Templates release merges; `[REDACTED]` took eight commits.
 
-**Wed 25 Nov** — starrupture-ci got seven changes, mostly mod index validation: loader ref gating, thumbnail key checks, a static intake check, and an automatic live publish left switched off. Two Agent Templates release merges; one chore in `[REDACTED]`.
+**Thu 26 Nov** — Four Agent Templates release merges and one starrupture-ci fix keeping autopilot client tests off live data. One chore commit in `[REDACTED]`.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 released products, contribute a commit count and nothing else, so it has no idea what
