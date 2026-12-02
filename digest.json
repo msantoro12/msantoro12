@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "days": 5,
-  "commitsToday": 6,
-  "commitsInWindow": 86,
-  "headline": "6 commits today",
-  "prose": "**Mon 30 Nov** — Nothing landed anywhere. Whatever was broken stayed exactly as broken, which counts as stability.\n\n**Sun 29 Nov** — One release merge in Agent Templates and a lone chore in `[REDACTED]`. Light upkeep, nothing new started.\n\n**Sat 28 Nov** — Three release merges in Agent Templates. Across `[REDACTED]`, seven commits, mostly docs, plus a chore. A day for landing and writing things down.\n\n**Fri 27 Nov** — starrupture-ci hardened its server version map: gated before signing, with failed name checks dropped and alerts on missing rows. Five Agent Templates release merges; eight commits in `[REDACTED]`.\n\n**Thu 26 Nov** — Four Agent Templates release merges, a starrupture-ci change keeping autopilot client test checks off live data, and one chore in `[REDACTED]`."
+  "commitsToday": 8,
+  "commitsInWindow": 114,
+  "headline": "8 commits today",
+  "prose": "**Tue 1 Dec** — Two Agent Templates release merges, plus a session-sync release in Agent Plugins that fixes Remote Control names after account switches. Twenty-two commits in `[REDACTED]`, nearly all uncategorised. A volume day, shape unknown.\n\n**Mon 30 Nov** — starrupture-ci taught its dump tooling about new server layout keys and runtime overrides. Two Agent Templates release merges. `[REDACTED]` took forty-three commits, mostly features, with a few fixes and docs.\n\n**Sun 29 Nov** — One Agent Templates release merge and a lone chore in `[REDACTED]`. Light upkeep, nothing new started.\n\n**Sat 28 Nov** — Three Agent Templates release merges. `[REDACTED]` saw seven commits, mostly docs, plus a chore. A day for landing things and writing them down.\n\n**Fri 27 Nov** — starrupture-ci hardened its server version map: gated before signing, bad name checks dropped, alerts on missing rows. Five Agent Templates release merges; eight commits in `[REDACTED]`."
 }

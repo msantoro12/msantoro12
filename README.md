@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Mon 30 Nov** — Nothing landed anywhere. Whatever was broken stayed exactly as broken, which counts as stability.
+**Tue 1 Dec** — Two Agent Templates release merges, plus a session-sync release in Agent Plugins that fixes Remote Control names after account switches. Twenty-two commits in `[REDACTED]`, nearly all uncategorised. A volume day, shape unknown.
 
-**Sun 29 Nov** — One release merge in Agent Templates and a lone chore in `[REDACTED]`. Light upkeep, nothing new started.
+**Mon 30 Nov** — starrupture-ci taught its dump tooling about new server layout keys and runtime overrides. Two Agent Templates release merges. `[REDACTED]` took forty-three commits, mostly features, with a few fixes and docs.
 
-**Sat 28 Nov** — Three release merges in Agent Templates. Across `[REDACTED]`, seven commits, mostly docs, plus a chore. A day for landing and writing things down.
+**Sun 29 Nov** — One Agent Templates release merge and a lone chore in `[REDACTED]`. Light upkeep, nothing new started.
 
-**Fri 27 Nov** — starrupture-ci hardened its server version map: gated before signing, with failed name checks dropped and alerts on missing rows. Five Agent Templates release merges; eight commits in `[REDACTED]`.
+**Sat 28 Nov** — Three Agent Templates release merges. `[REDACTED]` saw seven commits, mostly docs, plus a chore. A day for landing things and writing them down.
 
-**Thu 26 Nov** — Four Agent Templates release merges, a starrupture-ci change keeping autopilot client test checks off live data, and one chore in `[REDACTED]`.
+**Fri 27 Nov** — starrupture-ci hardened its server version map: gated before signing, bad name checks dropped, alerts on missing rows. Five Agent Templates release merges; eight commits in `[REDACTED]`.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 released products, contribute a commit count and nothing else, so it has no idea what
