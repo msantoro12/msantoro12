@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "days": 5,
-  "commitsToday": 8,
-  "commitsInWindow": 114,
-  "headline": "8 commits today",
-  "prose": "**Tue 1 Dec** — Two Agent Templates release merges, plus a session-sync release in Agent Plugins that fixes Remote Control names after account switches. Twenty-two commits in `[REDACTED]`, nearly all uncategorised. A volume day, shape unknown.\n\n**Mon 30 Nov** — starrupture-ci taught its dump tooling about new server layout keys and runtime overrides. Two Agent Templates release merges. `[REDACTED]` took forty-three commits, mostly features, with a few fixes and docs.\n\n**Sun 29 Nov** — One Agent Templates release merge and a lone chore in `[REDACTED]`. Light upkeep, nothing new started.\n\n**Sat 28 Nov** — Three Agent Templates release merges. `[REDACTED]` saw seven commits, mostly docs, plus a chore. A day for landing things and writing them down.\n\n**Fri 27 Nov** — starrupture-ci hardened its server version map: gated before signing, bad name checks dropped, alerts on missing rows. Five Agent Templates release merges; eight commits in `[REDACTED]`."
+  "commitsToday": 4,
+  "commitsInWindow": 112,
+  "headline": "4 commits today",
+  "prose": "**Thu 3 Dec** — No commits. The repositories were given a moment to think about what they had done.\n\n**Wed 2 Dec** — starrupture-ci repointed at the new mod loader organisation. session-sync in Agent Plugins now restores connectors automatically, with one reminder per switch. Six commits in `[REDACTED]`.\n\n**Tue 1 Dec** — session-sync gained connector parity across accounts and restores Remote Control names after a switch. Agent Templates landed a release and folded in lessons. Forty-three commits in `[REDACTED]`, all uncategorised.\n\n**Mon 30 Nov** — starrupture-ci taught its dumps new server layout keys and runtime overrides. Two Agent Templates release merges. Forty-three commits in `[REDACTED]`, mostly features.\n\n**Sun 29 Nov** — One Agent Templates release merge and a lone chore in `[REDACTED]`. Light upkeep, nothing new started."
 }

@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Tue 1 Dec** — Two Agent Templates release merges, plus a session-sync release in Agent Plugins that fixes Remote Control names after account switches. Twenty-two commits in `[REDACTED]`, nearly all uncategorised. A volume day, shape unknown.
+**Thu 3 Dec** — No commits. The repositories were given a moment to think about what they had done.
 
-**Mon 30 Nov** — starrupture-ci taught its dump tooling about new server layout keys and runtime overrides. Two Agent Templates release merges. `[REDACTED]` took forty-three commits, mostly features, with a few fixes and docs.
+**Wed 2 Dec** — starrupture-ci repointed at the new mod loader organisation. session-sync in Agent Plugins now restores connectors automatically, with one reminder per switch. Six commits in `[REDACTED]`.
+
+**Tue 1 Dec** — session-sync gained connector parity across accounts and restores Remote Control names after a switch. Agent Templates landed a release and folded in lessons. Forty-three commits in `[REDACTED]`, all uncategorised.
+
+**Mon 30 Nov** — starrupture-ci taught its dumps new server layout keys and runtime overrides. Two Agent Templates release merges. Forty-three commits in `[REDACTED]`, mostly features.
 
 **Sun 29 Nov** — One Agent Templates release merge and a lone chore in `[REDACTED]`. Light upkeep, nothing new started.
-
-**Sat 28 Nov** — Three Agent Templates release merges. `[REDACTED]` saw seven commits, mostly docs, plus a chore. A day for landing things and writing them down.
-
-**Fri 27 Nov** — starrupture-ci hardened its server version map: gated before signing, bad name checks dropped, alerts on missing rows. Five Agent Templates release merges; eight commits in `[REDACTED]`.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 released products, contribute a commit count and nothing else, so it has no idea what
