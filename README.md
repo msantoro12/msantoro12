@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Thu 3 Dec** — No commits. The repositories were given a moment to think about what they had done.
+**Fri 4 Dec** — Twenty-one commits, all in `[REDACTED]`: twenty uncategorised and one release. A busy day with the curtains drawn.
 
-**Wed 2 Dec** — starrupture-ci repointed at the new mod loader organisation. session-sync in Agent Plugins now restores connectors automatically, with one reminder per switch. Six commits in `[REDACTED]`.
+**Thu 3 Dec** — starrupture-ci moved private plugin checks to a manually dispatched workflow and queued Steam jobs. session-sync in Agent Plugins now reconnects connectors after account switches. Twenty-nine commits in `[REDACTED]`, some fixes and tests.
 
-**Tue 1 Dec** — session-sync gained connector parity across accounts and restores Remote Control names after a switch. Agent Templates landed a release and folded in lessons. Forty-three commits in `[REDACTED]`, all uncategorised.
+**Wed 2 Dec** — starrupture-ci moved to the new mod loader organisation. session-sync in Agent Plugins now restores connectors automatically, with one reminder per switch. Six commits in `[REDACTED]`.
 
-**Mon 30 Nov** — starrupture-ci taught its dumps new server layout keys and runtime overrides. Two Agent Templates release merges. Forty-three commits in `[REDACTED]`, mostly features.
+**Tue 1 Dec** — session-sync gained connector parity across accounts and restores Remote Control names after a switch. Agent Templates landed a release and folded in lessons. Forty-three commits in `[REDACTED]`, nearly all uncategorised.
 
-**Sun 29 Nov** — One Agent Templates release merge and a lone chore in `[REDACTED]`. Light upkeep, nothing new started.
+**Mon 30 Nov** — starrupture-ci applied Game SDK runtime overrides to new dumps and asked the server layout for more keys. Two Agent Templates release merges. Twenty-nine commits in `[REDACTED]`, mostly features.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 released products, contribute a commit count and nothing else, so it has no idea what
