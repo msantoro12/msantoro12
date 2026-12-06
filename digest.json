@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "days": 5,
-  "commitsToday": 30,
-  "commitsInWindow": 149,
-  "headline": "30 commits today",
-  "prose": "**Sat 5 Dec** — 28 commits to `[REDACTED]`, none of them typed as fix, feature or docs. A Saturday of steady, uncategorised accretion.\n\n**Fri 4 Dec** — Three release merges landed in Agent Templates, back to back. Elsewhere, `[REDACTED]` took 77 commits, almost all untyped, plus a lone identity change. A day of shipping and sweeping up.\n\n**Thu 3 Dec** — starrupture-ci got a dispatch-only workflow for checking private plugins, and watcher runs now wait instead of being replaced. session-sync learned to reconnect connectors after an account switch. `[REDACTED]` logged fixes, tests and docs.\n\n**Wed 2 Dec** — starrupture-ci moved to the new loader organisation and its README caught up. session-sync gained automatic connector restore and local MCP entries, then one reminder per switch instead of several. `[REDACTED]` saw three quiet commits.\n\n**Tue 1 Dec** — session-sync got connector parity across accounts, and its switch sweep now restores Remote Control names. Agent Templates merged a release and a lessons fold. `[REDACTED]` saw three small commits."
+  "commitsToday": 11,
+  "commitsInWindow": 152,
+  "headline": "11 commits today",
+  "prose": "**Sun 6 Dec** — Three Agent Templates release merges, back to back, and a single commit in `[REDACTED]`. A day spent shipping what was already built rather than starting anything.\n\n**Sat 5 Dec** — Two more Agent Templates release merges. `[REDACTED]` took 28 commits, none fitting a standard type, plus one chore in a second private repo. Heads down; shape only.\n\n**Fri 4 Dec** — Three Agent Templates release merges. `[REDACTED]` logged 77 commits, nearly all uncategorised, alongside one chore and one release elsewhere. The busiest day of the week by count, contents withheld.\n\n**Thu 3 Dec** — starrupture-ci moved private plugin checks into a dispatch-only workflow, quieted the log, queued Steam jobs and kept waiting watcher runs. Agent Plugins session-sync fixed connector reconnection after account switches. Nine private commits: fixes, tests, docs.\n\n**Wed 2 Dec** — starrupture-ci moved to the StarRupture-ModLoader organisation, scanned the server against loader main again, and refreshed its README. Agent Plugins session-sync gained automatic connector restore. Three private commits in `[REDACTED]`, mostly housekeeping."
 }

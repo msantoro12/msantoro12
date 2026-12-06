@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Sat 5 Dec** — 28 commits to `[REDACTED]`, none of them typed as fix, feature or docs. A Saturday of steady, uncategorised accretion.
+**Sun 6 Dec** — Three Agent Templates release merges, back to back, and a single commit in `[REDACTED]`. A day spent shipping what was already built rather than starting anything.
 
-**Fri 4 Dec** — Three release merges landed in Agent Templates, back to back. Elsewhere, `[REDACTED]` took 77 commits, almost all untyped, plus a lone identity change. A day of shipping and sweeping up.
+**Sat 5 Dec** — Two more Agent Templates release merges. `[REDACTED]` took 28 commits, none fitting a standard type, plus one chore in a second private repo. Heads down; shape only.
 
-**Thu 3 Dec** — starrupture-ci got a dispatch-only workflow for checking private plugins, and watcher runs now wait instead of being replaced. session-sync learned to reconnect connectors after an account switch. `[REDACTED]` logged fixes, tests and docs.
+**Fri 4 Dec** — Three Agent Templates release merges. `[REDACTED]` logged 77 commits, nearly all uncategorised, alongside one chore and one release elsewhere. The busiest day of the week by count, contents withheld.
 
-**Wed 2 Dec** — starrupture-ci moved to the new loader organisation and its README caught up. session-sync gained automatic connector restore and local MCP entries, then one reminder per switch instead of several. `[REDACTED]` saw three quiet commits.
+**Thu 3 Dec** — starrupture-ci moved private plugin checks into a dispatch-only workflow, quieted the log, queued Steam jobs and kept waiting watcher runs. Agent Plugins session-sync fixed connector reconnection after account switches. Nine private commits: fixes, tests, docs.
 
-**Tue 1 Dec** — session-sync got connector parity across accounts, and its switch sweep now restores Remote Control names. Agent Templates merged a release and a lessons fold. `[REDACTED]` saw three small commits.
+**Wed 2 Dec** — starrupture-ci moved to the StarRupture-ModLoader organisation, scanned the server against loader main again, and refreshed its README. Agent Plugins session-sync gained automatic connector restore. Three private commits in `[REDACTED]`, mostly housekeeping.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 released products, contribute a commit count and nothing else, so it has no idea what
