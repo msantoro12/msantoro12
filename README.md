@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Sun 6 Dec** — Three Agent Templates release merges, back to back, and a single commit in `[REDACTED]`. A day spent shipping what was already built rather than starting anything.
+**Tue 8 Dec** — Two more Agent Templates release merges, and a session-sync update so connector notices appear only for connectors a session actually uses. Three docs-only commits in `[REDACTED]`.
 
-**Sat 5 Dec** — Two more Agent Templates release merges. `[REDACTED]` took 28 commits, none fitting a standard type, plus one chore in a second private repo. Heads down; shape only.
+**Mon 7 Dec** — Agent Templates only: an opt-in code graph landed, then a patch for its excludes and workspace folders, plus a token-savings docs page. Memory-search got a token cap and a query log. Four release merges around it.
 
-**Fri 4 Dec** — Three Agent Templates release merges. `[REDACTED]` logged 77 commits, nearly all uncategorised, alongside one chore and one release elsewhere. The busiest day of the week by count, contents withheld.
+**Sun 6 Dec** — Landing day. Agent Templates took six release merges back to back, while Agent Plugins shipped four session-sync releases: plugin mirroring across desktop accounts, checkpoint planning, and a pre-compact marker fix. Two single-commit `[REDACTED]` entries.
 
-**Thu 3 Dec** — starrupture-ci moved private plugin checks into a dispatch-only workflow, quieted the log, queued Steam jobs and kept waiting watcher runs. Agent Plugins session-sync fixed connector reconnection after account switches. Nine private commits: fixes, tests, docs.
+**Sat 5 Dec** — Two release merges in Agent Templates. The rest sat in `[REDACTED]`: 28 commits, all untyped, plus a lone chore elsewhere. Volume without labels suggests iteration rather than releases, though the log won't say.
 
-**Wed 2 Dec** — starrupture-ci moved to the StarRupture-ModLoader organisation, scanned the server against loader main again, and refreshed its README. Agent Plugins session-sync gained automatic connector restore. Three private commits in `[REDACTED]`, mostly housekeeping.
+**Fri 4 Dec** — Three more Agent Templates release merges. Private work was heavy: 77 commits in one `[REDACTED]`, 76 of them untyped, plus a chore and a release commit elsewhere. A day mostly spent out of public view.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 released products, contribute a commit count and nothing else, so it has no idea what
