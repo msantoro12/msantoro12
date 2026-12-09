@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Tue 8 Dec** — Two more Agent Templates release merges, and a session-sync update so connector notices appear only for connectors a session actually uses. Three docs-only commits in `[REDACTED]`.
+**Tue 8 Dec** — Two more release merges in Agent Templates. In Agent Plugins, session-sync now raises connector notices only for connectors a session actually uses. A `[REDACTED]` repo took three docs commits.
 
-**Mon 7 Dec** — Agent Templates only: an opt-in code graph landed, then a patch for its excludes and workspace folders, plus a token-savings docs page. Memory-search got a token cap and a query log. Four release merges around it.
+**Mon 7 Dec** — Agent Templates: an opt-in code graph for agent-companion, then excludes and workspace folders for it, plus a token cap on memory search and a docs-only token-savings page. One chore commit in `[REDACTED]`.
 
-**Sun 6 Dec** — Landing day. Agent Templates took six release merges back to back, while Agent Plugins shipped four session-sync releases: plugin mirroring across desktop accounts, checkpoint planning, and a pre-compact marker fix. Two single-commit `[REDACTED]` entries.
+**Sun 6 Dec** — A landing day: six release merges in Agent Templates, and four session-sync releases in Agent Plugins covering plugin mirroring across desktop accounts and after-switch reporting. Two single-commit touches in `[REDACTED]`.
 
-**Sat 5 Dec** — Two release merges in Agent Templates. The rest sat in `[REDACTED]`: 28 commits, all untyped, plus a lone chore elsewhere. Volume without labels suggests iteration rather than releases, though the log won't say.
+**Sat 5 Dec** — Two release merges in Agent Templates, quiet by comparison. The volume sat in `[REDACTED]`: 28 commits, none categorised, plus a chore commit.
 
-**Fri 4 Dec** — Three more Agent Templates release merges. Private work was heavy: 77 commits in one `[REDACTED]`, 76 of them untyped, plus a chore and a release commit elsewhere. A day mostly spent out of public view.
+**Fri 4 Dec** — Three release merges in Agent Templates. `[REDACTED]` took most of the effort: 77 commits, one tagged identity, plus a release commit and a chore commit.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 released products, contribute a commit count and nothing else, so it has no idea what
