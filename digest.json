@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "days": 5,
-  "commitsToday": 23,
-  "commitsInWindow": 83,
-  "headline": "23 commits today",
-  "prose": "**Wed 9 Dec** — A switching day: five session-sync changes in Agent Plugins, chiefly keeping the other account's remote sessions detached so no quit is needed. Three release merges in Agent Templates. `[REDACTED]` took five commits.\n\n**Tue 8 Dec** — session-sync in Agent Plugins gained a cross-org comment relay and a single home chat for notices. starrupture-ci carried loader headers and placement fields forward. Three Agent Templates release merges. `[REDACTED]` added five commits, mostly docs.\n\n**Mon 7 Dec** — Agent Templates gained an opt-in code graph and a token cap on memory search, followed by the release merges to land them. `[REDACTED]` managed a single chore.\n\n**Sun 6 Dec** — More landing than starting: six release merges in Agent Templates, and four session-sync updates in Agent Plugins, including plugin mirroring across desktop accounts. `[REDACTED]` logged two commits.\n\n**Sat 5 Dec** — The weight sat out of view: `[REDACTED]` took twenty-nine commits, all but one uncategorised. In public, just two release merges in Agent Templates."
+  "commitsToday": 21,
+  "commitsInWindow": 104,
+  "headline": "21 commits today",
+  "prose": "**Thu 10 Dec** — Mostly landing. starrupture-ci gained a manual layout scan, more server keys and release lints; Agent Templates merged a run of releases; session-sync worked on identity across accounts. One chore commit in `[REDACTED]`.\n\n**Wed 9 Dec** — starrupture-ci now relaunches the game after an early exit and judges the server file by content, not build number. Agent Templates merged seven releases; session-sync let account switches happen without quitting. Six commits in `[REDACTED]`.\n\n**Tue 8 Dec** — starrupture-ci lets a supersede read the loader header from a branch and carries the placement location field forward. session-sync gained one home chat and a cross-org comment relay. Five commits in `[REDACTED]`, mostly docs.\n\n**Mon 7 Dec** — Agent Templates day: an opt-in code graph with workspace excludes, a token-savings page, and a memory-search token cap with query log. One chore commit in `[REDACTED]`.\n\n**Sun 6 Dec** — Release after release: six merges on Agent Templates, four session-sync changes around account switching and plugin mirroring. Two commits in `[REDACTED]`."
 }
