@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Thu 10 Dec** — Mostly landing. starrupture-ci gained a manual layout scan, more server keys and release lints; Agent Templates merged a run of releases; session-sync worked on identity across accounts. One chore commit in `[REDACTED]`.
+**Sat 12 Dec** — Nothing public. `[REDACTED]` recorded eleven commits: mostly uncategorised, two tagged as interface work, one chore.
 
-**Wed 9 Dec** — starrupture-ci now relaunches the game after an early exit and judges the server file by content, not build number. Agent Templates merged seven releases; session-sync let account switches happen without quitting. Six commits in `[REDACTED]`.
+**Fri 11 Dec** — starrupture-ci released held version-map keys, accepted remeasured ones and stopped failing when there is nothing to write. session-sync got two resume-after-switch fixes; GSS Stats merged a release. `[REDACTED]`: 58 commits.
 
-**Tue 8 Dec** — starrupture-ci lets a supersede read the loader header from a branch and carries the placement location field forward. session-sync gained one home chat and a cross-org comment relay. Five commits in `[REDACTED]`, mostly docs.
+**Thu 10 Dec** — A landing day. starrupture-ci added server layout keys, a manual scan and release lints; Agent Templates cleared a run of release merges; session-sync tightened how identity follows the loaded account. `[REDACTED]`: one chore.
 
-**Mon 7 Dec** — Agent Templates day: an opt-in code graph with workspace excludes, a token-savings page, and a memory-search token cap with query log. One chore commit in `[REDACTED]`.
+**Wed 9 Dec** — starrupture-ci merged server-key work and now judges the server file by content. Agent Templates merged seven releases back to back; session-sync kept Remote Control sessions detached across account switches. `[REDACTED]`: six commits.
 
-**Sun 6 Dec** — Release after release: six merges on Agent Templates, four session-sync changes around account switching and plugin mirroring. Two commits in `[REDACTED]`.
+**Tue 8 Dec** — starrupture-ci carried the placement location field to new builds. Agent Plugins gained a cross-org comment relay and one home chat for notices; Agent Templates merged three releases. `[REDACTED]`: five commits, three docs.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 released products, contribute a commit count and nothing else, so it has no idea what
