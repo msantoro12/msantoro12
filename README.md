@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Sat 12 Dec** — Little to report in public. Two `[REDACTED]` repos moved: a lone chore in one, ten commits in the other, mostly uncategorised with a little ux.
+**Sun 13 Dec** — Agent Templates landed two releases. Agent Plugins' session-sync can now reconnect Remote Control after a restart at no cost. One chore in a `[REDACTED]` repository.
 
-**Fri 11 Dec** — starrupture-ci tidied its server layout check so a run with nothing to write passes cleanly. Agent Plugins fixed two session-sync problems and GSS Stats shipped. `[REDACTED]` logged 57 commits.
+**Sat 12 Dec** — Agent Templates merged a release. Three `[REDACTED]` repositories took fourteen commits: ten mostly uncategorised with two ux, a release, docs and chore trio, and a lone chore.
 
-**Thu 10 Dec** — Mostly landing and hardening. starrupture-ci widened its server layout keys and tightened supersede handling, Agent Templates merged a run of releases, and Agent Plugins worked through session-sync identity after account switches.
+**Fri 11 Dec** — starrupture-ci taught the server map to accept remeasured keys, release held ones and finish green with nothing to write. Session-sync took two fixes, GSS Stats a release. A `[REDACTED]` repository logged 57 uncategorised commits.
 
-**Wed 9 Dec** — starrupture-ci now judges the server file by content rather than build number. Agent Templates was largely release merges; Agent Plugins kept Remote Control sessions intact across account switches. `[REDACTED]` added a few commits.
+**Thu 10 Dec** — Landing and hardening. starrupture-ci reworked server layout scanning and publishing over fifteen changes, Agent Templates merged ten branches, and session-sync shipped nine changes, largely about keeping account identity straight.
 
-**Tue 8 Dec** — Agent Plugins gave session-sync a single home chat for notices and a cross-org comment relay. starrupture-ci carried a placement field to new builds, Agent Templates merged releases, and `[REDACTED]` was mostly docs.
+**Wed 9 Dec** — starrupture-ci merged server keys and learned to relaunch the game after an early exit. Agent Templates landed seven releases, session-sync six changes. Two `[REDACTED]` repositories logged six commits.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 released products, contribute a commit count and nothing else, so it has no idea what
