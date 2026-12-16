@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Sun 13 Dec** — Agent Templates landed two releases. Agent Plugins' session-sync can now reconnect Remote Control after a restart at no cost. One chore in a `[REDACTED]` repository.
+**Wed 16 Dec** — One merge in Agent Plugins: a session-sync fix for comment touching. A small day, so far.
 
-**Sat 12 Dec** — Agent Templates merged a release. Three `[REDACTED]` repositories took fourteen commits: ten mostly uncategorised with two ux, a release, docs and chore trio, and a lone chore.
+**Tue 15 Dec** — One chore commit in `[REDACTED]`, and that was the day.
 
-**Fri 11 Dec** — starrupture-ci taught the server map to accept remeasured keys, release held ones and finish green with nothing to write. Session-sync took two fixes, GSS Stats a release. A `[REDACTED]` repository logged 57 uncategorised commits.
+**Mon 14 Dec** — starrupture-ci asked for more in its SDK name lookup and version map. Agent Templates merged a slow-hook run record and API review range reading; session-sync chats now share one Drive check. One `[REDACTED]` chore.
 
-**Thu 10 Dec** — Landing and hardening. starrupture-ci reworked server layout scanning and publishing over fifteen changes, Agent Templates merged ten branches, and session-sync shipped nine changes, largely about keeping account identity straight.
+**Sun 13 Dec** — Releasing day: three agent-companion releases in Agent Templates, plus a Windows path fix for a hooks test. session-sync gained a free Remote Control reconnect after restarts. One `[REDACTED]` chore.
 
-**Wed 9 Dec** — starrupture-ci merged server keys and learned to relaunch the game after an early exit. Agent Templates landed seven releases, session-sync six changes. Two `[REDACTED]` repositories logged six commits.
+**Sat 12 Dec** — One agent-companion release in Agent Templates. In `[REDACTED]`: a single chore; three commits across release, docs and chore; and ten, mostly unclassified, two of them UX.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 released products, contribute a commit count and nothing else, so it has no idea what

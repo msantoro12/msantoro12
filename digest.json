@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-16",
   "days": 5,
-  "commitsToday": 2,
-  "commitsInWindow": 123,
-  "headline": "2 commits today",
-  "prose": "**Sun 13 Dec** — Agent Templates landed two releases. Agent Plugins' session-sync can now reconnect Remote Control after a restart at no cost. One chore in a `[REDACTED]` repository.\n\n**Sat 12 Dec** — Agent Templates merged a release. Three `[REDACTED]` repositories took fourteen commits: ten mostly uncategorised with two ux, a release, docs and chore trio, and a lone chore.\n\n**Fri 11 Dec** — starrupture-ci taught the server map to accept remeasured keys, release held ones and finish green with nothing to write. Session-sync took two fixes, GSS Stats a release. A `[REDACTED]` repository logged 57 uncategorised commits.\n\n**Thu 10 Dec** — Landing and hardening. starrupture-ci reworked server layout scanning and publishing over fifteen changes, Agent Templates merged ten branches, and session-sync shipped nine changes, largely about keeping account identity straight.\n\n**Wed 9 Dec** — starrupture-ci merged server keys and learned to relaunch the game after an early exit. Agent Templates landed seven releases, session-sync six changes. Two `[REDACTED]` repositories logged six commits."
+  "commitsToday": 1,
+  "commitsInWindow": 30,
+  "headline": "1 commits today",
+  "prose": "**Wed 16 Dec** — One merge in Agent Plugins: a session-sync fix for comment touching. A small day, so far.\n\n**Tue 15 Dec** — One chore commit in `[REDACTED]`, and that was the day.\n\n**Mon 14 Dec** — starrupture-ci asked for more in its SDK name lookup and version map. Agent Templates merged a slow-hook run record and API review range reading; session-sync chats now share one Drive check. One `[REDACTED]` chore.\n\n**Sun 13 Dec** — Releasing day: three agent-companion releases in Agent Templates, plus a Windows path fix for a hooks test. session-sync gained a free Remote Control reconnect after restarts. One `[REDACTED]` chore.\n\n**Sat 12 Dec** — One agent-companion release in Agent Templates. In `[REDACTED]`: a single chore; three commits across release, docs and chore; and ten, mostly unclassified, two of them UX."
 }
