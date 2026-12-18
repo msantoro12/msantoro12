@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Thu 17 Dec** — Two releases. agent-companion shipped from Agent Templates, and session-sync in Agent Plugins now runs more of the account switch inside the plugin, which means fewer model turns.
+**Fri 18 Dec** — No commits. The repositories were left to their own devices and, by the log's account, behaved.
 
-**Wed 16 Dec** — Merged a small session-sync fix in Agent Plugins, plus one chore commit to `[REDACTED]`. A day spent landing rather than starting.
+**Thu 17 Dec** — A release day. `session-sync` shipped twice: more of the account switch now runs inside the plugin, so fewer model turns, plus a fixer hold during switch prep. Agent Templates cut a release. One chore commit in `[REDACTED]`.
 
-**Tue 15 Dec** — One chore commit to `[REDACTED]`, and nothing public. Housekeeping cadence.
+**Wed 16 Dec** — One fix merged into `session-sync`, and a single chore commit landed in `[REDACTED]`. A small day, spent closing things out rather than opening them.
 
-**Mon 14 Dec** — starrupture-ci's version map learned two more save subsystem members and the megamachine door flag. Agent Templates merged slow-hook run records and a retry for API review range failures. One `[REDACTED]` chore commit.
+**Tue 15 Dec** — One chore commit in `[REDACTED]`. Nothing else.
 
-**Sun 13 Dec** — Mostly merges: three agent-companion releases and a Windows path fix for the code index test in Agent Templates, plus a Remote Control reconnect after restart in session-sync. One `[REDACTED]` chore commit.
+**Mon 14 Dec** — Mostly merges. `starrupture-ci` learned to ask for more of the game's structures, including the megamachine door flag. Agent Templates took a slow-hook run record and API review retries. `session-sync` now shares one Drive check across simultaneous chats.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 released products, contribute a commit count and nothing else, so it has no idea what

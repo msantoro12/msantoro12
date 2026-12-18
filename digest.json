@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "days": 5,
   "commitsToday": 4,
-  "commitsInWindow": 20,
+  "commitsInWindow": 18,
   "headline": "4 commits today",
-  "prose": "**Thu 17 Dec** — Two releases. agent-companion shipped from Agent Templates, and session-sync in Agent Plugins now runs more of the account switch inside the plugin, which means fewer model turns.\n\n**Wed 16 Dec** — Merged a small session-sync fix in Agent Plugins, plus one chore commit to `[REDACTED]`. A day spent landing rather than starting.\n\n**Tue 15 Dec** — One chore commit to `[REDACTED]`, and nothing public. Housekeeping cadence.\n\n**Mon 14 Dec** — starrupture-ci's version map learned two more save subsystem members and the megamachine door flag. Agent Templates merged slow-hook run records and a retry for API review range failures. One `[REDACTED]` chore commit.\n\n**Sun 13 Dec** — Mostly merges: three agent-companion releases and a Windows path fix for the code index test in Agent Templates, plus a Remote Control reconnect after restart in session-sync. One `[REDACTED]` chore commit."
+  "prose": "**Fri 18 Dec** — No commits. The repositories were left to their own devices and, by the log's account, behaved.\n\n**Thu 17 Dec** — A release day. `session-sync` shipped twice: more of the account switch now runs inside the plugin, so fewer model turns, plus a fixer hold during switch prep. Agent Templates cut a release. One chore commit in `[REDACTED]`.\n\n**Wed 16 Dec** — One fix merged into `session-sync`, and a single chore commit landed in `[REDACTED]`. A small day, spent closing things out rather than opening them.\n\n**Tue 15 Dec** — One chore commit in `[REDACTED]`. Nothing else.\n\n**Mon 14 Dec** — Mostly merges. `starrupture-ci` learned to ask for more of the game's structures, including the megamachine door flag. Agent Templates took a slow-hook run record and API review retries. `session-sync` now shares one Drive check across simultaneous chats."
 }
