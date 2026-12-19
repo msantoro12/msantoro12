@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Fri 18 Dec** — No commits. The repositories were left to their own devices and, by the log's account, behaved.
+**Sat 19 Dec** — Three merges into `starrupture-ci`, all adjusting which rows the server and template extraction passes emit. No new features; a day spent landing and tightening the pipeline.
 
-**Thu 17 Dec** — A release day. `session-sync` shipped twice: more of the account switch now runs inside the plugin, so fewer model turns, plus a fixer hold during switch prep. Agent Templates cut a release. One chore commit in `[REDACTED]`.
+**Fri 18 Dec** — `starrupture-ci` took three merges: the usmap and dumper DLL now ship as build artifacts, and the README documents the SDK dumper. One chore commit to `[REDACTED]`.
 
-**Wed 16 Dec** — One fix merged into `session-sync`, and a single chore commit landed in `[REDACTED]`. A small day, spent closing things out rather than opening them.
+**Thu 17 Dec** — Released agent-companion in Agent Templates, plus two session-sync releases in Agent Plugins: more of the account switch now runs inside the plugin, with fewer model turns. One chore commit to `[REDACTED]`.
 
-**Tue 15 Dec** — One chore commit in `[REDACTED]`. Nothing else.
+**Wed 16 Dec** — Merged a session-sync fix in Agent Plugins touching comment handling. One chore commit to `[REDACTED]`, which is all anyone outside gets to know about it.
 
-**Mon 14 Dec** — Mostly merges. `starrupture-ci` learned to ask for more of the game's structures, including the megamachine door flag. Agent Templates took a slow-hook run record and API review retries. `session-sync` now shares one Drive check across simultaneous chats.
+**Tue 15 Dec** — A single chore commit to `[REDACTED]`. Quiet, steady, unremarkable by design.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 released products, contribute a commit count and nothing else, so it has no idea what
