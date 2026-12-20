@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Sat 19 Dec** — Three merges into `starrupture-ci`, all adjusting which rows the server and template extraction passes emit. No new features; a day spent landing and tightening the pipeline.
+**Sun 20 Dec** — Agent Templates cut an agent-companion release and spent the rest on lessons: a restored title, a day folded in, binding rules tagged with who decided them, one held for a dedup call. `[REDACTED]` took six commits, all uncategorised.
 
-**Fri 18 Dec** — `starrupture-ci` took three merges: the usmap and dumper DLL now ship as build artifacts, and the README documents the SDK dumper. One chore commit to `[REDACTED]`.
+**Sat 19 Dec** — starrupture-ci merged three branches, all adding rows for servers and templates. Two `[REDACTED]` projects added eight commits, seven uncategorised and one chore. A day of landing work, not starting it.
 
-**Thu 17 Dec** — Released agent-companion in Agent Templates, plus two session-sync releases in Agent Plugins: more of the account switch now runs inside the plugin, with fewer model turns. One chore commit to `[REDACTED]`.
+**Fri 18 Dec** — starrupture-ci merged three branches: a usmap artifact, a README for the SDK dumper, and the dumper DLL as an artifact. `[REDACTED]` logged one chore commit.
 
-**Wed 16 Dec** — Merged a session-sync fix in Agent Plugins touching comment handling. One chore commit to `[REDACTED]`, which is all anyone outside gets to know about it.
+**Thu 17 Dec** — Agent Plugins shipped two session-sync releases: a fixer hold during account-switch prep, and more of the switch running in the plugin, with fewer model turns. Agent Templates released agent-companion. `[REDACTED]`: one chore.
 
-**Tue 15 Dec** — A single chore commit to `[REDACTED]`. Quiet, steady, unremarkable by design.
+**Wed 16 Dec** — Quiet. Agent Plugins merged one small session-sync fix, and `[REDACTED]` logged a single chore commit.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 released products, contribute a commit count and nothing else, so it has no idea what
