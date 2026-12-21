@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Sun 20 Dec** — Agent Templates cut an agent-companion release and spent the rest on lessons: a restored title, a day folded in, binding rules tagged with who decided them, one held for a dedup call. `[REDACTED]` took six commits, all uncategorised.
+**Mon 21 Dec** — Two merges, both landing rather than starting: a release into Agent Templates and a session-sync fix for Windows alerts in Agent Plugins.
 
-**Sat 19 Dec** — starrupture-ci merged three branches, all adding rows for servers and templates. Two `[REDACTED]` projects added eight commits, seven uncategorised and one chore. A day of landing work, not starting it.
+**Sun 20 Dec** — Agent Templates shipped three releases and tidied its lessons docs; Agent Plugins merged a session-sync feature. Private work in `[REDACTED]`: nine commits, eight of them untyped.
 
-**Fri 18 Dec** — starrupture-ci merged three branches: a usmap artifact, a README for the SDK dumper, and the dumper DLL as an artifact. `[REDACTED]` logged one chore commit.
+**Sat 19 Dec** — starrupture-ci took three CI merges, all adjusting extra server rows and templates. Private work in `[REDACTED]` added eight commits, seven untyped and one chore.
 
-**Thu 17 Dec** — Agent Plugins shipped two session-sync releases: a fixer hold during account-switch prep, and more of the switch running in the plugin, with fewer model turns. Agent Templates released agent-companion. `[REDACTED]`: one chore.
+**Fri 18 Dec** — starrupture-ci merged three CI changes around the SDK dumper: a usmap artifact, a dumper DLL artifact and a README to match. One chore commit in `[REDACTED]`.
 
-**Wed 16 Dec** — Quiet. Agent Plugins merged one small session-sync fix, and `[REDACTED]` logged a single chore commit.
+**Thu 17 Dec** — Two session-sync releases in Agent Plugins moved more of the account switch into the plugin and added a fixer hold during switch prep; Agent Templates took one release. One chore commit in `[REDACTED]`.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 released products, contribute a commit count and nothing else, so it has no idea what
