@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Mon 21 Dec** — Two merges, both landing rather than starting: a release into Agent Templates and a session-sync fix for Windows alerts in Agent Plugins.
+**Tue 22 Dec** — No commits. The repositories have been advised to enjoy the quiet while it lasts.
 
-**Sun 20 Dec** — Agent Templates shipped three releases and tidied its lessons docs; Agent Plugins merged a session-sync feature. Private work in `[REDACTED]`: nine commits, eight of them untyped.
+**Mon 21 Dec** — A landing day: an Agent Templates release, and an Agent Plugins fix for session-sync alerts on Windows. `[REDACTED]` took two small commits.
 
-**Sat 19 Dec** — starrupture-ci took three CI merges, all adjusting extra server rows and templates. Private work in `[REDACTED]` added eight commits, seven untyped and one chore.
+**Sun 20 Dec** — Mostly Agent Templates: several agent-companion releases, and lessons folded in, with every binding rule tagged by who decided it. Agent Plugins merged session-sync work; `[REDACTED]` added nine commits.
 
-**Fri 18 Dec** — starrupture-ci merged three CI changes around the SDK dumper: a usmap artifact, a dumper DLL artifact and a README to match. One chore commit in `[REDACTED]`.
+**Sat 19 Dec** — starrupture-ci gained extra server rows and their templates, all merged. Elsewhere, `[REDACTED]` logged eight commits, mostly of no declared type.
 
-**Thu 17 Dec** — Two session-sync releases in Agent Plugins moved more of the account switch into the plugin and added a fixer hold during switch prep; Agent Templates took one release. One chore commit in `[REDACTED]`.
+**Fri 18 Dec** — starrupture-ci merged work on dumper DLL and usmap artifacts, plus README coverage of the SDK dumper. `[REDACTED]` managed a single chore.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 released products, contribute a commit count and nothing else, so it has no idea what

@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "days": 5,
-  "commitsToday": 3,
-  "commitsInWindow": 38,
-  "headline": "3 commits today",
-  "prose": "**Mon 21 Dec** — Two merges, both landing rather than starting: a release into Agent Templates and a session-sync fix for Windows alerts in Agent Plugins.\n\n**Sun 20 Dec** — Agent Templates shipped three releases and tidied its lessons docs; Agent Plugins merged a session-sync feature. Private work in `[REDACTED]`: nine commits, eight of them untyped.\n\n**Sat 19 Dec** — starrupture-ci took three CI merges, all adjusting extra server rows and templates. Private work in `[REDACTED]` added eight commits, seven untyped and one chore.\n\n**Fri 18 Dec** — starrupture-ci merged three CI changes around the SDK dumper: a usmap artifact, a dumper DLL artifact and a README to match. One chore commit in `[REDACTED]`.\n\n**Thu 17 Dec** — Two session-sync releases in Agent Plugins moved more of the account switch into the plugin and added a fixer hold during switch prep; Agent Templates took one release. One chore commit in `[REDACTED]`."
+  "commitsToday": 23,
+  "commitsInWindow": 58,
+  "headline": "23 commits today",
+  "prose": "**Tue 22 Dec** — No commits. The repositories have been advised to enjoy the quiet while it lasts.\n\n**Mon 21 Dec** — A landing day: an Agent Templates release, and an Agent Plugins fix for session-sync alerts on Windows. `[REDACTED]` took two small commits.\n\n**Sun 20 Dec** — Mostly Agent Templates: several agent-companion releases, and lessons folded in, with every binding rule tagged by who decided it. Agent Plugins merged session-sync work; `[REDACTED]` added nine commits.\n\n**Sat 19 Dec** — starrupture-ci gained extra server rows and their templates, all merged. Elsewhere, `[REDACTED]` logged eight commits, mostly of no declared type.\n\n**Fri 18 Dec** — starrupture-ci merged work on dumper DLL and usmap artifacts, plus README coverage of the SDK dumper. `[REDACTED]` managed a single chore."
 }
