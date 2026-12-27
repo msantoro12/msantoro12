@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Thu 24 Dec** — Christmas Eve, and the commit log is observing it with total discipline.
+**Sun 27 Dec** — starrupture-ci merged one change: a carry key for ammo items, from the vmap branch.
 
-**Wed 23 Dec** — A single chore in `[REDACTED]`. The sort of day a repository barely notices.
+**Sat 26 Dec** — Landing and tidying. Agent Plugins shed stray root files and specific example names; GSS Stats gained placeholders in its routine docs. Elsewhere, `[REDACTED]` took 27 commits, nearly all unclassified.
 
-**Tue 22 Dec** — Two Agent Templates releases landed. `[REDACTED]` took most of the effort: fixes leading, documentation and tests close behind. A day of hardening.
+**Fri 25 Dec** — All `[REDACTED]`: 44 commits, mostly unclassified, with a thin seam of features, tests, fixes and chores. One repository did the bulk of it; the others barely stirred.
 
-**Mon 21 Dec** — Another Agent Templates release, and a fix for session sync alerts on Windows in Agent Plugins. `[REDACTED]` barely stirred.
+**Thu 24 Dec** — A single chore commit in `[REDACTED]`. Housekeeping, in the smallest available unit.
 
-**Sun 20 Dec** — A landing day: Agent Templates releases, plus lessons restored, folded in and tagged with who decided each binding rule. Agent Plugins merged new session sync work.
+**Wed 23 Dec** — One chore in `[REDACTED]`, and nothing else.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 released products, contribute a commit count and nothing else, so it has no idea what
