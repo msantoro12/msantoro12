@@ -132,6 +132,10 @@ deliberately leaky prose to confirm the gate still catches things.
 Add it to `scripts/projects.json` with a `label` to give a public repo a friendlier name than
 its slug. Private repos stay anonymous whether or not they are listed, unless marked released.
 
+For a listed repo that GitHub reports as public, the words of its label and repo name also
+count as public vocabulary for the gate, even in a week with no push to it. The file's own
+`"private"` flag plays no part, and an unreleased private repo's name never counts.
+
 ## Released private projects
 
 Some private repos are shipped products whose work is fine to talk about — the source stays

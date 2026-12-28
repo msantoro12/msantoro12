@@ -217,9 +217,15 @@ if (repos.length === 0) {
 const since = new Date(Date.now() - DAYS * 86_400_000);
 const days = new Map(); // dayKey -> { public: [], private: Map<label, Map<type, n>> }
 const privateCorpus = []; // for the canary only; never sent anywhere
-// Label and slug of every RELEASED private repo seen: public words for the gate, so
-// "Best Sudoku" in the prose is not mistaken for a private-only token.
-const releasedNames = [];
+// Label and slug of every project the world may already hear named: public words for
+// the gate, so "Best Sudoku" in the prose is not mistaken for a private-only token.
+// Two sources: every RELEASED private repo seen in the window (added below), and
+// every repo listed in projects.json that GITHUB reports as public, whether or not
+// it was pushed to lately. The file's own "private" flag is never consulted.
+// An unreleased private repo is never added, listed or not.
+const publicNames = repos
+  .filter((r) => r.private === false && projectFor(r.full_name))
+  .flatMap((r) => [projectFor(r.full_name).label ?? r.name, r.name]);
 
 for (let i = 0; i < DAYS; i++) {
   const key = dayKey(new Date(Date.now() - i * 86_400_000).toISOString());
@@ -233,7 +239,7 @@ for (const repo of repos) {
   // model sees -- its bucket key below stays internal.
   const isPublic = reportsPublicly(repo);
   const label = projectFor(repo.full_name)?.label ?? repo.name;
-  if (repo.private && isPublic) releasedNames.push(label, repo.name);
+  if (repo.private && isPublic) publicNames.push(label, repo.name);
 
   const token = tokenFor.get(repo.full_name) ?? READ_TOKEN;
 
@@ -428,12 +434,14 @@ const STOPWORDS = new Set(
 
 const tokens = (s) => s.toLowerCase().match(/[a-z][a-z0-9-]{2,}/g) ?? [];
 // Public vocabulary: every forwarded subject (public and released repos alike),
-// plus the label and slug of each released private repo.
+// plus the label and slug in publicNames (listed public repos and released ones).
+// The phrase check below shares this word test, so a public name on its own does
+// not make a three-word run private.
 const publicTokens = new Set([
   ...[...days.values()]
     .flatMap((b) => b.public)
     .flatMap(({ subject }) => tokens(subject)),
-  ...releasedNames.flatMap(tokens),
+  ...publicNames.flatMap(tokens),
 ]);
 // Words and PHRASES that appear only in private commit subjects.
 //
