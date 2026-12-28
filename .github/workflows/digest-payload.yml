@@ -71,6 +71,9 @@ jobs:
           # personal fine-grained tokens from all of its content. Nothing to set up.
           GH_PUBLIC_TOKEN: ${{ github.token }}
           GH_USER: ${{ github.repository_owner }}
+          # Optional. Read-only token owned by the org, only for named repos the token
+          # above cannot read. Unset, nothing changes.
+          GH_ORG_TOKEN: ${{ secrets.PROFILE_ORG_READ_TOKEN }}
           PAYLOAD_FILE: ${{ runner.temp }}/digest-payload.txt
         run: node scripts/build-digest.mjs
 

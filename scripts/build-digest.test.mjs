@@ -79,6 +79,7 @@ globalThis.fetch = async (url) => {
   const name = path.split('/').slice(2, 4).join('/');
   let body;
   if (path === '/user/repos') body = repos;
+  else if (path === '/users/someone') body = { id: 4242, login: 'someone' };
   else if (path.endsWith('/activity')) body = [];
   else if (path.endsWith('/commits')) body = commits[name] ?? [];
   else throw new Error('unexpected request ' + path);
@@ -132,4 +133,207 @@ test('the name of a listed but unreleased private repo stays private-only', () =
   const r = gate('Lantern lit, compass packed, then on to the harbour.');
   assert.equal(r.status, 1);
   assert.match(r.stderr, /3 private-only words/);
+});
+
+// --- coverage, extra token and held-back subjects ------------------------------
+
+const ORG_NOREPLY = '4242+someone@users.noreply.github.com';
+const today = now.slice(0, 10);
+
+// A fake GitHub that honours the author filter, the branch and the token.
+// commits: repo -> [{ ref, author: 'someone' | email | 'upstream', message, date }]
+function payload({ projects: named, list, commits = {}, activity = {}, readable, userId = 4242, orgToken = '' }) {
+  const dir = mkdtempSync(join(tmpdir(), 'digest-payload-'));
+  try {
+    mkdirSync(join(dir, 'scripts'));
+    const script = join(dir, 'scripts', 'build-digest.mjs');
+    copyFileSync(join(here, 'build-digest.mjs'), script);
+    writeFileSync(join(dir, 'scripts', 'projects.json'), JSON.stringify({ projects: named }));
+    const fake = join(dir, 'fake-fetch.mjs');
+    writeFileSync(
+      fake,
+      `const list = ${JSON.stringify(list)};
+const commits = ${JSON.stringify(commits)};
+const activity = ${JSON.stringify(activity)};
+const readable = ${JSON.stringify(readable ?? {})};
+const reply = (status, body) => ({ ok: status === 200, status, json: async () => body, text: async () => 'no' });
+globalThis.fetch = async (url, init) => {
+  const u = new URL(url);
+  const token = init.headers.Authorization.slice(7);
+  const name = u.pathname.split('/').slice(2, 4).join('/');
+  console.error('REQ ' + token + ' ' + u.pathname + u.search);
+  if (u.pathname === '/user/repos') return reply(200, list);
+  if (u.pathname === '/users/someone') return reply(200, { id: ${JSON.stringify(userId)}, login: 'someone' });
+  if (readable[name] && !readable[name].includes(token)) return reply(404);
+  if (u.pathname.endsWith('/activity'))
+    return reply(200, (activity[name] ?? []).map((b) => ({ actor: { login: 'someone' }, timestamp: ${JSON.stringify(now)}, ref: 'refs/heads/' + b })));
+  if (u.pathname.endsWith('/commits')) {
+    const all = (commits[name] ?? []).filter((c) => c.ref === u.searchParams.get('sha') && c.author === u.searchParams.get('author'));
+    const page = Number(u.searchParams.get('page'));
+    return reply(200, all.slice((page - 1) * 100, page * 100).map((c) => ({ sha: c.sha ?? c.message, commit: { message: c.message, author: { date: c.date ?? ${JSON.stringify(now)} } } })));
+  }
+  if (list.length && u.pathname.startsWith('/repos/')) return reply(200, { full_name: name, name: name.split('/')[1], private: true, pushed_at: ${JSON.stringify(now)}, default_branch: 'main' });
+  return reply(404);
+};
+`,
+    );
+    const r = spawnSync(process.execPath, ['--import', pathToFileURL(fake).href, script], {
+      encoding: 'utf8',
+      windowsHide: true,
+      env: {
+        ...process.env,
+        GH_READ_TOKEN: 'read',
+        GH_PUBLIC_TOKEN: '',
+        GH_ORG_TOKEN: orgToken,
+        GH_USER: 'someone',
+        DIGEST_DAYS: '5',
+        PAYLOAD_ONLY: '1',
+        PAYLOAD_FILE: '',
+        DIGEST_PROSE_FILE: '',
+        GITHUB_ACTIONS: '',
+      },
+    });
+    const requests = r.stderr.split('\n').filter((l) => l.startsWith('REQ '));
+    const lines = r.stdout.split('\n').filter((l) => /^ {2}(PUBLIC|PRIVATE)/.test(l));
+    return { ...r, requests, lines };
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+const OPEN = 'someone/invented-open';
+const openRepo = [repo(OPEN, false, now)];
+const mine = (message, extra = {}) => ({ ref: 'main', author: 'someone', message, ...extra });
+
+test('commits under either identity are found once each, and nobody else\'s', () => {
+  const r = payload({
+    projects: {},
+    list: openRepo,
+    commits: {
+      [OPEN]: [
+        mine('feat: by login'),
+        mine('feat: by address', { author: ORG_NOREPLY }),
+        mine('feat: both', { sha: 'x' }),
+        mine('feat: both', { sha: 'x', author: ORG_NOREPLY }),
+        mine('feat: from upstream', { author: 'upstream' }),
+      ],
+    },
+  });
+  assert.equal(r.status, 0, r.stderr);
+  assert.deepEqual(r.lines.sort(), [
+    '  PUBLIC invented-open: feat: both',
+    '  PUBLIC invented-open: feat: by address',
+    '  PUBLIC invented-open: feat: by login',
+  ]);
+});
+
+test('more than one page of commits is read', () => {
+  const r = payload({
+    projects: {},
+    list: openRepo,
+    commits: { [OPEN]: Array.from({ length: 130 }, (_, i) => mine(`feat: item ${i}`)) },
+  });
+  assert.equal(r.lines.length, 130, r.stderr);
+});
+
+test('an unreadable user id fails the run', () => {
+  const r = payload({ projects: {}, list: openRepo, userId: null });
+  assert.equal(r.status, 1);
+  assert.match(r.stdout, /User id not readable/);
+  assert.equal(r.lines.length, 0);
+});
+
+test('backup branches are skipped before the branch limit', () => {
+  const branches = [...Array.from({ length: 20 }, (_, i) => `backup/b${i}`), 'topic'];
+  const r = payload({
+    projects: {},
+    list: openRepo,
+    activity: { [OPEN]: branches },
+    commits: { [OPEN]: [mine('feat: on topic', { ref: 'topic' })] },
+  });
+  assert.deepEqual(r.lines, ['  PUBLIC invented-open: feat: on topic'], r.stderr);
+  assert.ok(!r.requests.some((l) => l.includes('sha=backup')));
+});
+
+const ORG_REPO = 'someorg/invented-org';
+const orgCase = (orgToken) =>
+  payload({
+    projects: { [ORG_REPO]: { label: 'Invented Org', released: true } },
+    list: openRepo,
+    readable: { [ORG_REPO]: ['org'] },
+    commits: { [ORG_REPO]: [mine('feat: org work')] },
+    orgToken,
+  });
+
+test('the org token reads only a named repo the main token cannot', () => {
+  const r = orgCase('org');
+  assert.equal(r.status, 0, r.stderr);
+  assert.deepEqual(r.lines, ['  PUBLIC Invented Org: feat: org work']);
+  const used = r.requests.filter((l) => l.startsWith('REQ org '));
+  assert.ok(used.length && used.every((l) => l.includes(`/repos/${ORG_REPO}`)), used.join('\n'));
+});
+
+test('without the org token an unreadable named repo still fails the run', () => {
+  const r = orgCase('');
+  assert.equal(r.status, 1);
+  assert.match(r.stdout, /Repos not readable/);
+});
+
+const DEV = 'someone/invented-dev';
+const dev = (fields, messages, extra = {}) =>
+  payload({
+    projects: { [DEV]: { label: 'Invented Dev', released: true, ...fields } },
+    list: [repo(DEV, true, now)],
+    commits: { [DEV]: messages.map((m) => (typeof m === 'string' ? mine(m) : m)) },
+    ...extra,
+  });
+
+const SENSITIVE = [
+  'fix(rules): tighten', 'chore: security pass', 'feat: one rule', 'feat: admin page', 'fix: impersonation',
+  'fix: sign-in flow', 'fix: signin flow', 'fix: Sign In flow', 'fix: login screen', 'fix: auth check',
+  'feat: authorisation', 'fix: OAuth dance', 'fix: token refresh', 'chore: rotate secrets', 'fix: permission',
+  'fix: credentials', 'fix: apiKey load', 'fix: keys', 'chore: IAM roles', 'fix: App Check', 'fix: AppCheck',
+  'fix: HMAC compare', 'fix: bypassed gate', 'fix: leaky handle', 'fix: vulnerability', 'fix: exploitable path',
+  'fix: CVE note', 'feat: billing', 'feat: pricing table', 'chore: add testers', 'fix: PII in log',
+  'feat: emails', 'fix: Firestore query', 'feat: schema', 'chore: migrations',
+];
+const HARMLESS = ['feat: keyboard shortcuts', 'docs: author notes', 'docs: authored guide', 'feat: monkey sprite', 'fix: design index'];
+
+test('an in-development project holds back sensitive subjects and says so', () => {
+  const r = dev({ inDevelopment: true }, [...SENSITIVE, ...HARMLESS]);
+  assert.equal(r.status, 0, r.stderr);
+  assert.deepEqual(r.lines.sort(), HARMLESS.map((m) => `  PUBLIC Invented Dev (in development): ${m}`).sort());
+  assert.match(r.stdout, new RegExp(`Held back ${SENSITIVE.length} commit subjects`));
+  assert.match(r.stdout, /IN DEVELOPMENT:/);
+  for (const m of SENSITIVE) assert.ok(!r.stdout.includes(m), m);
+});
+
+test('a released project without the fields is unfiltered and unchanged', () => {
+  for (const fields of [{}, { inDevelopment: false }]) {
+    const r = dev(fields, ['fix: token refresh']);
+    assert.deepEqual(r.lines, ['  PUBLIC Invented Dev: fix: token refresh']);
+    assert.doesNotMatch(r.stdout, /IN DEVELOPMENT:|Held back/);
+  }
+});
+
+test('"from" holds back earlier commits, and a bad date holds back all', () => {
+  const yesterday = new Date(Date.now() - 86_400_000).toISOString();
+  const messages = [mine('feat: newer'), mine('feat: older', { date: yesterday })];
+  const r = dev({ from: today }, messages);
+  assert.deepEqual(r.lines, ['  PUBLIC Invented Dev: feat: newer'], r.stderr);
+  assert.match(r.stdout, /Held back 1 commit/);
+  for (const from of ['soon', '2026-02-30', '', null, 20260101]) {
+    const bad = dev({ from }, messages);
+    assert.deepEqual(bad.lines, [], `from=${from}`);
+    assert.match(bad.stdout, /Held back 2 commit/);
+  }
+});
+
+test('the two fields do nothing on a public repo', () => {
+  const r = payload({
+    projects: { [OPEN]: { label: 'Invented Open', released: true, inDevelopment: true, from: 'soon' } },
+    list: openRepo,
+    commits: { [OPEN]: [mine('fix: token refresh')] },
+  });
+  assert.deepEqual(r.lines, ['  PUBLIC Invented Open: fix: token refresh'], r.stderr);
 });

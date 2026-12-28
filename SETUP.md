@@ -85,6 +85,12 @@ webhook, not an account credential. Unset, the Discord step no-ops.
 subscription. Manage it at [claude.ai/code/routines](https://claude.ai/code/routines) — it
 needs the Claude GitHub app to have access to this repository.
 
+**Optional: `PROFILE_ORG_READ_TOKEN`**, also in the `digest` environment. A second
+fine-grained token with the same read-only permissions, owned by the organisation, for its
+private repositories. It is used only for repos named in `projects.json` that
+`PROFILE_READ_TOKEN` cannot read, never to list repos. Name a private org repo only after this
+secret is set, because a named repo that no token can read fails every run.
+
 ## The data branch
 
 `digest-input` is a public branch, and that is fine. It holds only what the digest itself
@@ -155,8 +161,34 @@ vocabulary for the gate. Logs and errors may name it.
 - **Adding one** is a single-line change on `main`; a push to `projects.json` re-runs the
   payload job. Then run the `PAYLOAD_ONLY=1` check above: the repo should appear under its
   label and no other private repo's name should.
-- **Everything it ever committed in the window becomes public prose**, commit subjects
-  included. Read its recent log before flipping the flag.
+- **Everything committed in the window becomes public prose**, commit subjects included,
+  unless the fields below hold it back. Read its recent log before flipping the flag.
+
+### A project still in development
+
+Two optional fields, read only on a private repo with `"released": true`:
+
+```json
+"owner/repo": { "label": "Project name", "released": true, "from": "2027-01-01", "inDevelopment": true }
+```
+
+| Field | Effect |
+|---|---|
+| `"from": "YYYY-MM-DD"` | Commits authored before that date (UTC) are held back. A value that is not a valid date holds back every commit of the repo. |
+| `"inDevelopment": true` | The payload calls it `Project name (in development)`, the writer is told never to present it as released, available or dated, and the word filter below applies. Any value except `false` turns it on. |
+
+The word filter holds back a whole subject line, scope included, if it contains any of:
+security, rule(s), admin, impersonat\*, sign-in / signin / sign in, login, auth\* or
+oauth\* (not "author"), token(s), secret(s), permission(s), credential(s), key(s), IAM, App
+Check, HMAC, bypass\*, leak\*, vulnerab\*, exploit\*, CVE, billing, pricing, tester(s), PII,
+email(s), Firestore, schema(s), migration(s). A `*` matches any ending. Case is ignored.
+
+**The filter has limits.** It matches words, so a sensitive subject worded any other way goes
+through. Misspell a field name and it is ignored. Check the payload (below) before and after
+turning a project on.
+
+A held-back subject is treated like a private one by the gate. The log shows only how many
+were held, and they are not counted anywhere in the payload.
 
 ## Things to know
 
@@ -168,6 +200,9 @@ vocabulary for the gate. Logs and errors may name it.
 - **The profile repo itself is excluded**, so the bot's nightly commits never count as work.
 - **Only commits you authored count.** A fork carries its upstream's history, so without
   this, forking someone's repo would put *their* commits on your profile as yours. Your own
-  commits on a fork do show up.
+  commits on a fork do show up. A commit is yours if GitHub matches it to your login or to
+  your no-reply address (`<user id>+<login>@users.noreply.github.com`). The run looks up the
+  id itself and fails if it cannot.
+- **`backup/*` branches are skipped** in every repo, before the limit of 15 branches per repo.
 - **A failed run leaves the last good README in place.** Failing loud and stale beats failing
   quiet and wrong.

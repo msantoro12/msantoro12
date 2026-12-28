@@ -78,6 +78,9 @@ jobs:
           # Optional. A channel-scoped webhook URL, not an account credential.
           # Unset, the Discord step no-ops.
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          # Optional. Read-only token owned by the org, only for named repos the token
+          # above cannot read. Unset, nothing changes.
+          GH_ORG_TOKEN: ${{ secrets.PROFILE_ORG_READ_TOKEN }}
           DIGEST_PROSE_FILE: ${{ runner.temp }}/prose.md
         run: node scripts/build-digest.mjs
 

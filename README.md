@@ -21,8 +21,8 @@ software at enterprise scale, now building things I actually want to use.
 **Thu 24 Dec** — One chore in `[REDACTED]`. Restraint, or wrapping paper.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
-released products, contribute a commit count and nothing else, so it has no idea what
-half of this is.</sub>
+projects chosen to be named, contribute a commit count and nothing else, so it has no
+idea what half of this is.</sub>
 
 <!-- NOW:END -->
 
