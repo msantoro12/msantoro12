@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Sun 27 Dec** — starrupture-ci merged one change: a carry key for ammo items, from the vmap branch.
+**Mon 28 Dec** — One merge in starrupture-ci: a feature branch for keying FName lookups by wide string.
 
-**Sat 26 Dec** — Landing and tidying. Agent Plugins shed stray root files and specific example names; GSS Stats gained placeholders in its routine docs. Elsewhere, `[REDACTED]` took 27 commits, nearly all unclassified.
+**Sun 27 Dec** — starrupture-ci mostly hardened: layout outage and pinning fixes, download retries, better client-check annotations, and a game client update landed. `[REDACTED]` got one chore.
 
-**Fri 25 Dec** — All `[REDACTED]`: 44 commits, mostly unclassified, with a thin seam of features, tests, fixes and chores. One repository did the bulk of it; the others barely stirred.
+**Sat 26 Dec** — Housekeeping across Agent Plugins and GSS Stats: stray files, generic example names, routine placeholders. Star Rupture Planner took a small fix. `[REDACTED]` ran to 27 commits, mostly uncategorised.
 
-**Thu 24 Dec** — A single chore commit in `[REDACTED]`. Housekeeping, in the smallest available unit.
+**Fri 25 Dec** — Entirely `[REDACTED]`: 44 commits, nearly all uncategorised, with a thin seam of features, tests, fixes and chores. The holiday was observed loosely.
 
-**Wed 23 Dec** — One chore in `[REDACTED]`, and nothing else.
+**Thu 24 Dec** — One chore in `[REDACTED]`. Restraint, or wrapping paper.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 released products, contribute a commit count and nothing else, so it has no idea what
