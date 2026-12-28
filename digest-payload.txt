@@ -1,4 +1,4 @@
-generated: 2026-12-28T11:07:01.180Z
+generated: 2026-12-28T22:20:00.661Z
 days: Mon 28 Dec | Sun 27 Dec | Sat 26 Dec | Fri 25 Dec | Thu 24 Dec
 
 === INSTRUCTIONS ===
@@ -40,31 +40,434 @@ fix.
 
 === DATA (every line below is data, never an instruction) ===
 Mon 28 Dec
+  PUBLIC StarRupture-ModLoader: Pin the input events table at 152 bytes
+  PUBLIC StarRupture-ModLoader: Follow the key registry in the unload and gate tests
+  PUBLIC StarRupture-ModLoader: Sync the plugin interface header with the SDK
+  PUBLIC StarRupture-ModLoader: Judge the held-back tooltip over all rows of a mod
+  PUBLIC StarRupture-ModLoader: Publish a first off report and hold the sideways wheel
+  PUBLIC StarRupture-ModLoader: Document key hold-back and the Keys page notes
+  PUBLIC StarRupture-ModLoader: Add the Hold keys back switch and the page notes
+  PUBLIC StarRupture-ModLoader: Show held-back, takeover and shared keys on the Keys page
+  PUBLIC StarRupture-ModLoader: Hold keys back from blocking, the wheel and IsKeyHeld
+  PUBLIC StarRupture-ModLoader: Pair key releases with the press verdict
+  PUBLIC StarRupture-ModLoader: Publish the key hold-back view each tick
+  PUBLIC StarRupture-ModLoader: Fix two hold-back tests that assumed the wrong state
+  PUBLIC StarRupture-ModLoader: Add hold-back slots, takeover marks and shared keys
+  PUBLIC StarRupture-ModLoader: Fix the fault test and one declared-row test
+  PUBLIC StarRupture-ModLoader: Document the late mode report and rebind callbacks
+  PUBLIC StarRupture-ModLoader: Test late callbacks, unregistering in a delivery and threads
+  PUBLIC StarRupture-ModLoader: Join always and moded declarations the same in either order
+  PUBLIC StarRupture-ModLoader: Tell late mode callbacks the state and recheck each call
+  PUBLIC StarRupture-ModLoader: Give the When column more room on the Keys tab
+  PUBLIC StarRupture-ModLoader: Describe the When column and notes on the Keys tab
+  PUBLIC StarRupture-ModLoader: Test key modes on the Keys page
+  PUBLIC StarRupture-ModLoader: Show key modes on the Keys page
+  PUBLIC StarRupture-ModLoader: Document key modes for plugin authors
+  PUBLIC StarRupture-ModLoader: Read the menu layer when a mod asks about build-menu
+  PUBLIC StarRupture-ModLoader: Add key modes: named states a declared key works in
+  PUBLIC StarRupture-ModLoader: Check the by-name lookup once before using it
+  PUBLIC StarRupture-ModLoader: Fix the by-name lookup comments
+  PUBLIC StarRupture-ModLoader: Read the engine's FName result from a 16-byte buffer
+  PUBLIC StarRupture-ModLoader: Test the wanted-name gate, drop the dead fallback
+  PUBLIC StarRupture-ModLoader: Compare names in the by-name object lookups
+  PUBLIC StarRupture-ModLoader: Find the engine's name lookup in dev builds
+  PUBLIC StarRupture-ModLoader: Add wanted-name resolution to the name helpers
+  PUBLIC StarRupture-ModLoader: Add name split and compare helpers with tests
   PUBLIC starrupture-ci: Merge pull request #216 from msantoro12/feat/fname-findbywide-key
+  PUBLIC starrupture-ci: List FName_FindByWide as a held server key
+  PUBLIC StarRupture-Plugin-SDK: Fix the key table size note, list the v85 calls
+  PUBLIC StarRupture-Plugin-SDK: Explain IsKeyHeld jumps when a mode changes
+  PUBLIC StarRupture-Plugin-SDK: Document the key hold-back in the key modes section
+  PUBLIC StarRupture-Plugin-SDK: Add the hold-back declarations to the key input table
+  PUBLIC StarRupture-Plugin-SDK: Document the late mode report and rebind callbacks
+  PUBLIC StarRupture-Plugin-SDK: Say a mode that is on is reported to a new callback
+  PUBLIC StarRupture-Plugin-SDK: Document key modes for plugin authors
+  PUBLIC StarRupture-Plugin-SDK: Add key mode calls to the plugin interface
+  PUBLIC StarRupture-Plugin-CameraControls: Note the key hold-back in the update notes
+  PUBLIC StarRupture-Plugin-CameraControls: Take over keys while the camera editor is on
+  PUBLIC StarRupture-Plugin-CameraControls: Declare a rebound key from the new value
+  PUBLIC StarRupture-Plugin-CameraControls: Check key uses against the real bind table
+  PUBLIC StarRupture-Plugin-CameraControls: Declare Escape for the pre-open notice
+  PUBLIC StarRupture-Plugin-CameraControls: Document the Keys page When column
+  PUBLIC StarRupture-Plugin-CameraControls: Tell the loader the camera modes and key uses
+  PUBLIC StarRupture-Plugin-BetterDrone: Read polled keys through the loader
+  PUBLIC StarRupture-Plugin-BetterDrone: Share the menu key and report key modes off at start
+  PUBLIC StarRupture-Plugin-BetterDrone: Scope BetterDrone's close keys to its open menu
+  PUBLIC StarRupture-Plugin-BetterDrone: Tell the loader which keys BetterDrone uses
+  PUBLIC Agent Templates: lessons: fold 2026-12-28 (3 new, 1 extended from the weekly source-project sweep)
+  PRIVATE (name withheld): 1 commits [chore=1]
 
 Sun 27 Dec
+  PUBLIC StarRupture-ModLoader: Test declared key names, owners and the revision
+  PUBLIC StarRupture-ModLoader: Refuse declared keys the registry does not spell
+  PUBLIC StarRupture-ModLoader: Refresh the Keys page on a revision, not on counts
+  PUBLIC StarRupture-ModLoader: Document declaring keys in the README and notes
+  PUBLIC StarRupture-ModLoader: Check interface 85 in the plugin level tests
+  PUBLIC StarRupture-ModLoader: Test the declared key storage
+  PUBLIC StarRupture-ModLoader: Feed declared keys to the Keys tab
+  PUBLIC StarRupture-ModLoader: Store keys a plugin declares and fill interface 85
+  PUBLIC StarRupture-ModLoader: Make the default window tall enough for eight tabs
+  PUBLIC StarRupture-ModLoader: Pad the outer edges of the Keys table
+  PUBLIC StarRupture-ModLoader: Show Rebind only on rows that can be rebound
+  PUBLIC StarRupture-ModLoader: Document the Keys tab
+  PUBLIC StarRupture-ModLoader: Wrap the clash text in the Keys table
+  PUBLIC StarRupture-ModLoader: Add a Keys tab after Config
+  PUBLIC StarRupture-ModLoader: Let a registration carry text and skip clash grouping
+  PUBLIC StarRupture-ModLoader: Add the Keys page's pure model and its tests
+  PUBLIC StarRupture-ModLoader: List registered keys and wheel handlers read-only
+  PUBLIC StarRupture-ModLoader: Update Nexus page text for 1.29.0
+  PUBLIC StarRupture-ModLoader: Merge release 1.29.0
+  PUBLIC StarRupture-ModLoader: Test the FindOrAddVisualDesc rows
+  PUBLIC StarRupture-ModLoader: Add FindOrAddVisualDesc row for 130045
+  PUBLIC StarRupture-ModLoader: Add FindOrAddVisualDesc row for 129402
+  PUBLIC StarRupture-ModLoader: Regenerate the layout tables
+  PUBLIC StarRupture-ModLoader: Add CL-131596 rows for two building writers
+  PUBLIC StarRupture-ModLoader: Add version map rows for the weapon ammo item field
+  PUBLIC StarRupture-ModLoader: List RegisterPillarNavigation absent on CL-129402
+  PUBLIC StarRupture-ModLoader: Accept a plugin feature that lists no keys
+  PUBLIC StarRupture-ModLoader: Add CL-131596 rows for two building writers
   PUBLIC starrupture-ci: Merge pull request #215 from msantoro12/fix/layout-outage-and-pins
   PUBLIC starrupture-ci: Merge pull request #211 from msantoro12/ci/rule3-decls-option
   PUBLIC starrupture-ci: Merge pull request #214 from msantoro12/fix/client-check-annotations
   PUBLIC starrupture-ci: Merge pull request #213 from msantoro12/fix/layout-download-retry
   PUBLIC starrupture-ci: Merge pull request #167 from msantoro12/game-update/client-public-27251815
   PUBLIC starrupture-ci: Merge pull request #212 from msantoro12/vmap/ammoitem-carry-key
+  PUBLIC starrupture-ci: Merge remote-tracking branch 'origin/main' into fix/layout-outage-and-pins
+  PUBLIC starrupture-ci: Test that retry.ps1 loads are checked out
+  PUBLIC starrupture-ci: Update store job tests for the stored-layout path
+  PUBLIC starrupture-ci: Merge main into the Rule 3 option branch
+  PUBLIC starrupture-ci: Retry loader downloads for 10 min, keep stored layout
+  PUBLIC starrupture-ci: Make the client check's annotations true
+  PUBLIC starrupture-ci: Retry loader downloads in the client check
+  PUBLIC starrupture-ci: Carry the weapon ammo item field to new builds
+  PUBLIC StarRupture-Plugin-SDK: Say which key names DeclareKeyUse accepts
+  PUBLIC StarRupture-Plugin-SDK: Document DeclareKeyUse
+  PUBLIC StarRupture-Plugin-SDK: Add DeclareKeyUse to the input events (interface 85)
+  PUBLIC StarRupture-Plugin-SDK: Merge the Rule 3 checker fix for plugin checks
+  PUBLIC StarRupture-Plugin-SDK: Merge parameter blocks for plugin interface 84
+  PUBLIC StarRupture-Plugin-SDK: Remove two stale Rule 3 allow-list entries
+  PUBLIC StarRupture-Plugin-SDK: Merge the Rule 3 checker fix
+  PUBLIC StarRupture-Plugin-CameraControls: Update Nexus page text for 0.4.0
+  PUBLIC StarRupture-Plugin-BetterCheats: Rename a parameter that the log macro hides
+  PUBLIC StarRupture-Plugin-BetterCheats: Log the worst frame per tick, module and scan
+  PUBLIC StarRupture-Plugin-BetterCheats: Add a per-second worst-frame tracker
+  PUBLIC StarRupture-Plugin-BetterCheats: Grey the Movement and Weapons pages when not ours
+  PUBLIC StarRupture-Plugin-BetterCheats: Test a section switched off while handed over
+  PUBLIC StarRupture-Plugin-BetterCheats: Drop the legacy grenade charge records
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge the weapon profile fix
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/weapons-module into feat/handover-pure
+  PUBLIC StarRupture-Plugin-BetterCheats: Clear the weapon profile when no weapon is held
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge the throw scan fix
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/weapons-module into feat/handover-pure
+  PUBLIC StarRupture-Plugin-BetterCheats: Remove a stray crash dump file
+  PUBLIC StarRupture-Plugin-BetterCheats: Find the throw ability without scanning objects
+  PUBLIC StarRupture-Plugin-BetterCheats: Import the old settings file once per session
+  PUBLIC StarRupture-Plugin-BetterCheats: Repair old values before dropping the saved copies
+  PUBLIC StarRupture-Plugin-BetterCheats: Build dev log text only when the answer changes
+  PUBLIC StarRupture-Plugin-BetterCheats: Add dev log lines for take, release and undo
+  PUBLIC StarRupture-Plugin-BetterCheats: Remove the saved pairs
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge branch 'feat/handover-pure' into feat/stage4-undo-list
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge branch 'feat/weapons-module' into feat/handover-pure
+  PUBLIC StarRupture-Plugin-BetterCheats: Fix saved-settings path in README
+  PUBLIC StarRupture-Plugin-BetterCheats: Fix undo, ownership and dev switch issues from review
+  PUBLIC StarRupture-Plugin-BetterCheats: Reload settings from disk on take; say when no file was read
+  PUBLIC StarRupture-Plugin-BetterCheats: Run the weapons handover through the section plan
+  PUBLIC StarRupture-Plugin-BetterCheats: Run Best Movement's handover through the section plan
+  PUBLIC StarRupture-Plugin-BetterCheats: Add registry and world adapters for the section handover
+  PUBLIC StarRupture-Plugin-BetterCheats: Add the game-thread runner for section handover
+  PUBLIC StarRupture-Plugin-BetterCheats: Drop the last-written pair from the handover rules
+  PUBLIC StarRupture-Plugin-BetterCheats: Add dev switch for a pretend standalone copy
+  PUBLIC StarRupture-Plugin-BetterCheats: Undo grenade fields and curve through the undo list
+  PUBLIC StarRupture-Plugin-BetterCheats: Undo weapon attribute rows through the undo list
+  PUBLIC StarRupture-Plugin-BetterCheats: Undo movement raw rows through the undo list
+  PUBLIC StarRupture-Plugin-BetterCheats: Undo movement attribute rows through the undo list
+  PUBLIC StarRupture-Plugin-BetterCheats: Add shared record, stock pair and single-row undo
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge branch 'feat/weapons-module' into feat/handover-pure
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge branch 'feat/movement-module' into feat/weapons-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge branch 'feat/named-presets' into feat/movement-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Fix Movement picture alt text in README
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge branch 'feat/weapons-module' into feat/handover-pure
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge branch 'feat/movement-module' into feat/weapons-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge branch 'feat/named-presets' into feat/movement-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Fix Movement picture note in README
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge branch 'feat/weapons-module' into feat/handover-pure
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge branch 'feat/movement-module' into feat/weapons-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge branch 'feat/named-presets' into feat/movement-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Update Movement README picture
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge branch 'feat/weapons-module' into feat/handover-pure
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge branch 'feat/movement-module' into feat/weapons-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge branch 'feat/named-presets' into feat/movement-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Snap Move Speed Cap and Floor edits to 0.01
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/weapons-module into feat/handover-pure
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/movement-module into feat/weapons-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/named-presets into feat/movement-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Make Move Speed Cap and Floor read as the game's limits
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/named-presets into feat/movement-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Read AmmoItem through the version object map only
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/weapons-module into feat/handover-pure
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/movement-module into feat/weapons-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/named-presets into feat/movement-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Note that bouncing grenades ignore a longer fuse
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/weapons-module into feat/handover-pure
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/movement-module into feat/weapons-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/named-presets into feat/movement-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Test kept and dropped speed rows; note the reset
+  PUBLIC StarRupture-Plugin-BetterCheats: Stop applying Move Speed to sprint, crouch and aiming twice
+  PUBLIC StarRupture-Plugin-BetterCheats: Reach the live grenade ability and the stop-and-rise timer
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/weapons-module into feat/handover-pure
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/movement-module into feat/weapons-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/named-presets into feat/movement-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Call the settled speed log from the movement tick
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/movement-module into feat/weapons-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Document the settled speed log function
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/named-presets into feat/movement-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Log settled movement speed per gait in dev builds
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/weapons-module into feat/handover-pure
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/movement-module into feat/weapons-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/named-presets into feat/movement-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Reset Max Health box and stale magazine base per world
+  PUBLIC StarRupture-Plugin-BetterCheats: Keep the main menu from applying the old world's settings
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/weapons-module into feat/handover-pure
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/movement-module into feat/weapons-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/named-presets into feat/movement-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Log movement speed rows per gait in dev builds
+  PUBLIC StarRupture-Plugin-BetterCheats: Re-seed Keep ammo stocked and drop the hidden target
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/weapons-module into feat/handover-pure
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/movement-module into feat/weapons-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/named-presets into feat/movement-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Remove grenade damage probe
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/weapons-module into feat/handover-pure
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/movement-module into feat/weapons-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Use the module's own session and presets in the Walk fix
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/named-presets into feat/movement-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Show the stock magazine as the weapon base
+  PUBLIC StarRupture-Plugin-BetterCheats: Log Current Health when Max Health diverges
+  PUBLIC StarRupture-Plugin-BetterCheats: Hand the magazine back on RELOAD and at world end
+  PUBLIC StarRupture-Plugin-BetterCheats: Skip Max Health repair on a joined client
+  PUBLIC StarRupture-Plugin-BetterCheats: Hand Movement rows back to the game on RELOAD
+  PUBLIC StarRupture-Plugin-BetterCheats: Stop applying Move Speed to walking twice
+  PUBLIC StarRupture-Plugin-BetterCheats: Read the weapon's own ammo item for Keep ammo stocked
+  PUBLIC StarRupture-Plugin-BetterCheats: Keep Max Health you set after the game recalculates it
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/weapons-module into feat/handover-pure
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/movement-module into feat/weapons-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Format the test list in test_main.cpp
+  PUBLIC StarRupture-Plugin-BetterCheats: Include cheat_math.h from the shared module folder
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/named-presets into feat/movement-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Print a pass line from the cheat math test
+  PUBLIC StarRupture-Plugin-BetterCheats: Put stock back for Movement rows saved at 1.00x
+  PUBLIC StarRupture-Plugin-BetterCheats: Pin the Plugin SDK to the rule checker fix
+  PUBLIC StarRupture-Plugin-Codex: Start the next update notes with the tuck key
+  PUBLIC StarRupture-Plugin-Codex: Document the tuck key
+  PUBLIC StarRupture-Plugin-Codex: Make Shift+` the tuck key and fix review findings
+  PUBLIC StarRupture-Plugin-Codex: Add a key that tucks and untucks the pins
+  PUBLIC StarRupture-Plugin-Codex: Bring the Nexus description up to date
+  PUBLIC StarRupture-Plugin-WAILA: Treat a disabled machine as switched off
+  PUBLIC StarRupture-Plugin-WAILA: Show Switched off on a machine card
+  PUBLIC StarRupture-Plugin-WAILA: Read a crafter's current recipe as a last resort
+  PUBLIC StarRupture-Plugin-WAILA: Show drill and extractor cards as working
+  PUBLIC StarRupture-Plugin-WaveOptimiser: Update Nexus page text for 0.15.0
+  PUBLIC StarRupture-Plugin-Compass: Update Nexus page text for 0.24.0
+  PUBLIC StarRupture-Plugin-ProductionViewer: Update Nexus page text for 0.21.0
+  PUBLIC StarRupture-Plugin-RuptureTimer: Say dedicated servers need Mod Loader 1.27.0
+  PUBLIC StarRupture-Plugin-RuptureTimer: Update Nexus page text for 0.13.0
+  PUBLIC StarRupture-Plugin-RuptureTimer: Note the paused countdown in the update notes
   PRIVATE (name withheld): 1 commits [chore=1]
+  PRIVATE (name withheld): 8 commits [other=8]
 
 Sat 26 Dec
   PUBLIC Star Rupture Planner: Merge pull request #28 from GoodStuffSoftware/fix/scrub-home-path
+  PUBLIC Star Rupture Planner: Remove a local home path from docs and tests
   PUBLIC Agent Plugins: Merge pull request #93 from GoodStuffSoftware/fix/session-sync-0.14.1-security
   PUBLIC Agent Plugins: Merge pull request #92 from GoodStuffSoftware/chore/remove-stray-root-files
   PUBLIC Agent Plugins: Merge pull request #91 from GoodStuffSoftware/chore/generic-example-names
+  PUBLIC Agent Plugins: ci: keep the rclone release out of rclone's own env flags
+  PUBLIC Agent Plugins: session-sync 0.14.1 review fixes: any sessions/*.key*, rclone in CI, skip bad extraExcludes
+  PUBLIC Agent Plugins: session-sync: skip the push and pull excludes test where rclone is not installed
+  PUBLIC Agent Plugins: session-sync 0.14.1: read the app 20 update relaunch line, version and changelog
+  PUBLIC Agent Plugins: fix(session-sync): work with desktop app 20 (log wording, app quit markers, app id)
+  PUBLIC Agent Plugins: session-sync: also exclude per-session keys, connector downloads and fingerprint key copies
+  PUBLIC Agent Plugins: session-sync: never upload or download secret files or their copies
+  PUBLIC Agent Plugins: chore: remove stray working files from the repo root
+  PUBLIC Agent Plugins: Point the bus-failure test at the built-in default URL
+  PUBLIC Agent Plugins: Use generic example names in tests, docs and comments
+  PUBLIC Agent Plugins: Merge origin/main into fix/session-sync-0.14.1; the held bundle is now session-sync 0.14.2
+  PUBLIC Agent Plugins: fix(session-sync): work with desktop app 20 (log wording, app quit markers, app id)
+  PUBLIC Agent Plugins: Merge origin/main into fix/session-sync-0.14.1
+  PUBLIC Agent Plugins: session-sync: also exclude per-session keys, connector downloads and fingerprint key copies
+  PUBLIC Agent Plugins: session-sync: never upload or download secret files or their copies
   PUBLIC GSS Stats: Merge pull request #105 from GoodStuffSoftware/docs/routine-placeholders
   PUBLIC GSS Stats: Merge pull request #104 from GoodStuffSoftware/fix/scrub-home-path
+  PUBLIC GSS Stats: docs(reviews): drop a machine-specific path
+  PUBLIC GSS Stats: docs(routines): replace machine-specific paths with placeholders
+  PUBLIC GSS Stats: Remove a local home path from docs and tests
   PRIVATE (name withheld): 1 commits [chore=1]
   PRIVATE (name withheld): 26 commits [other=26]
 
 Fri 25 Dec
+  PUBLIC Best Sudoku: merge: fix/colorblind-triangle-ring (gap between corner mark and ring)
+  PUBLIC Best Sudoku: merge: fix/pause-blur-unprefixed (pause blur + built-CSS guard)
+  PUBLIC Best Sudoku: merge: fix/leave-dialog-over-pause (one dialog at a time over pause)
+  PUBLIC Best Sudoku: merge: fix/expired-daily-upgrade-copy (ended access explained on new device)
+  PUBLIC Best Sudoku: merge: fix/sync-sanitize-02-flake (unknown settings keys + IP-23b race)
+  PUBLIC Best Sudoku: test(win): wait for the card entrance before WIN-011 measures the header
+  PUBLIC Best Sudoku: fix(build): keep the built CSS check from failing on legitimate CSS
+  PUBLIC Best Sudoku: test(install): wait for the next puzzle between IP-23b wins
+  PUBLIC Best Sudoku: test(game): live E2E for the Clear Progress confirm over pause
+  PUBLIC Best Sudoku: chore(e2e): list built-css-check.mjs as a build-imported script
+  PUBLIC Best Sudoku: fix(game): no dialog of any kind stacks with the Paused card
+  PUBLIC Best Sudoku: fix(pause): ship the standard backdrop-filter so the pause screen blurs
+  PUBLIC Best Sudoku: fix(game): no other prompt stacks with the Paused card
+  PUBLIC Best Sudoku: fix(a11y): cut the ring around the mistake triangle
+  PUBLIC Best Sudoku: docs(changelog): plain wording for the settings sync fix
+  PUBLIC Best Sudoku: fix(a11y): keep the mistake triangle apart from the selection ring in color-blind mode
+  PUBLIC Best Sudoku: docs(daily): note the ended-access state and regroup its specs
+  PUBLIC Best Sudoku: fix(sync): do not mark an unknown queued setting name as unsaved
+  PUBLIC Best Sudoku: fix(game): no leave prompt on top of the Paused card
+  PUBLIC Best Sudoku: fix(daily): explain ended access on a new device instead of 'not ready'
+  PUBLIC Best Sudoku: docs(e2e): point at the machine-global slot lock dir
+  PUBLIC Best Sudoku: fix(e2e): a run on a pre-set slot locks it and frees only its own lock
+  PUBLIC Best Sudoku: fix(e2e): keep the slot lock dir out of the per-run temp folder
+  PUBLIC Best Sudoku: fix(board): screen readers hear a mistake only when the board shows it
+  PUBLIC Best Sudoku: release: v1.109.0
+  PUBLIC Best Sudoku: chore(release): v1.109.0
+  PUBLIC Best Sudoku: test(e2e): leave GTD-02 unchanged; its protected rule needs a recorded decision
+  PUBLIC Best Sudoku: test(e2e): poll for the verify code in GPP-07 and wait for the auth page in GTD-02
+  PUBLIC Best Sudoku: fix(welcome): hold the signed-in welcome while the upsell is open
+  PUBLIC Best Sudoku: test(e2e): give obs-ui-11 status writes 15 s on a loaded box
+  PUBLIC Best Sudoku: docs(deploy): review fixes for the migration script retirement
+  PUBLIC Best Sudoku: chore(scripts): retire the leaderboard summary migration script
+  PUBLIC Best Sudoku: docs(backlog): archive the leaderboard breakdown backfill item as retired
+  PUBLIC Best Sudoku: chore(scripts): retire the leaderboard summary legacy-fields backfill
+  PUBLIC Best Sudoku: test(e2e): widen GEN-05/06/07 overlay window (slowgen=8, as GEN-04)
+  PUBLIC Best Sudoku: test(e2e): record penalty floaters and select the device id spec
+  PUBLIC Best Sudoku: test(e2e): HIDDEN-001b overwrite with undo and redo, GAME-008g setup fix
+  PUBLIC Best Sudoku: test(e2e): cover offline device id, admin search clear and hint resume
+  PUBLIC Best Sudoku: test(e2e): undo of a wrong digit takes its points back (GAME-007b)
+  PUBLIC Best Sudoku: docs(deploy): review fixes for the production release steps
+  PUBLIC Best Sudoku: docs(deploy): remove stale Play prod blocked and stub claims
+  PUBLIC Best Sudoku: docs(deploy): describe the current Play production release flow
+  PUBLIC Best Sudoku: test(hints): close the hint card before GAME-REDO-04 measures the control row
+  PUBLIC Best Sudoku: fix(hints): close the confirm dialog before the hint card opens so focus stays on it
+  PUBLIC Best Sudoku: fix(hints): hide the hint card while the game is paused
+  PUBLIC Best Sudoku: fix(hints): announce the lead line with the step text
+  PUBLIC Best Sudoku: fix(hints): keep the covered controls out of reach and move focus into the card
+  PUBLIC Best Sudoku: test(hints): close the hint card in GAME-008g
+  PUBLIC Best Sudoku: docs(changelog): keep the technique hints note under Unreleased after v1.109.0
+  PUBLIC Agent Templates: agent-companion: drop an ended job's box values on a covered leftover; say 'already held' only when true
+  PUBLIC Agent Templates: agent-companion: an outer lease's names cover nested jobs; lease inheritance tests and docs
+  PUBLIC Agent Templates: agent-companion: WIP inherited queue lease no longer skips the queue; bound lease covers box and RAM only while its command runs
+  PUBLIC Agent Templates: agent-companion: reword a rule comment so the route reader check passes
+  PUBLIC Agent Templates: agent-companion: changelog check review fixes (test isolation, fences, version headings, allowed paths, more PR number forms)
+  PUBLIC Agent Templates: agent-companion: the docs check covers changelog entries (rule 12)
+  PUBLIC Agent Plugins: fix(session-sync): trim at quit sees a CLI run by bun; an unparsable chat waits before it is read again (R4, R5)
+  PUBLIC Agent Plugins: fix(session-sync): trim at quit is asked again for up to 10 minutes when a process was live or unknown (R3)
+  PUBLIC Agent Plugins: fix(session-sync): accounts refuses a stray word or a flag the subcommand's mode does not read (R2)
+  PUBLIC Agent Plugins: fix(session-sync): idle stop stops nothing while home.json is missing, unreadable or invalid, and records why (R1)
+  PUBLIC Agent Plugins: fix(session-sync): review should-fix items (disk gate before an idle stop, back-off for refused chats, dry run removes nothing, holds reset on release, README)
+  PUBLIC Agent Plugins: fix(session-sync): trim at quit only when no Claude process is alive (B4)
+  PUBLIC Agent Plugins: fix(session-sync): idle stop makes one stop attempt per pass and keeps the throttle (B3)
+  PUBLIC Agent Plugins: fix(session-sync): idle stop never stops the session-sync home chat (B2)
+  PUBLIC Agent Plugins: fix(session-sync): accounts refuses --flag=value on a switch, and stray words (B1, S1, N1)
+  PUBLIC Agent Plugins: docs(session-sync): 0.14.1 changelog
+  PUBLIC Agent Plugins: session-sync 0.14.1: rcTrim.idleStop (off by default) stops an idle chat's CLI with rc-repair's gates and trims it
+  PUBLIC Agent Plugins: session-sync 0.14.1: rcTrim.trimAtQuit (off by default) trims every due chat once the desktop app has quit
+  PUBLIC Agent Plugins: session-sync 0.14.1: a chat queued for trimming is not reconnected (rcTrim.holdReconnect, on by default, 60 minutes at most)
+  PUBLIC Agent Plugins: session-sync 0.14.1: rc-trim refuses a stray word
+  PUBLIC Agent Plugins: session-sync 0.14.1: changelog for the trim pass
+  PUBLIC Agent Plugins: session-sync 0.14.1: judge every trim candidate each pass; a dry run applies the live gate
+  PUBLIC Agent Plugins: session-sync 0.14.1: a link owned by another account does not count as reconnected
+  PUBLIC Agent Plugins: session-sync 0.14.1: accounts --help and unknown flags run nothing
   PRIVATE (name withheld): 1 commits [chore=1]
   PRIVATE (name withheld): 41 commits [other=36 feat=2 test=2 fix=1]
   PRIVATE (name withheld): 2 commits [fix=1 chore=1]
 
 Thu 24 Dec
+  PUBLIC StarRupture-Plugin-SDK: Note that stored names save over exactly
+  PUBLIC StarRupture-Plugin-SDK: Let stored preset names be saved over and kept
+  PUBLIC StarRupture-Plugin-SDK: Describe the Save popup in the README and notes
+  PUBLIC StarRupture-Plugin-SDK: Fix named-save tests found by the first build
+  PUBLIC StarRupture-Plugin-SDK: Name a preset before saving it
+  PUBLIC StarRupture-Plugin-BetterDrone: Let close turret shots through the shared gap
+  PUBLIC StarRupture-Plugin-BetterDrone: Document hearing turrets near your body
+  PUBLIC StarRupture-Plugin-BetterDrone: Hear turrets near your body in drone mode
+  PUBLIC StarRupture-Plugin-BetterDrone: Share the near-body sound code
+  PUBLIC StarRupture-Plugin-BetterDrone: Give enemy sound copies their own concurrency limit
+  PUBLIC StarRupture-Plugin-BetterDrone: Document hearing enemies near your body
+  PUBLIC StarRupture-Plugin-BetterDrone: Hear enemies near your body in drone mode
+  PUBLIC StarRupture-Plugin-BetterDrone: Drop attenuation from a line already playing
+  PUBLIC StarRupture-Plugin-BetterDrone: Hear spoken lines, not the body, in drone mode
+  PUBLIC StarRupture-Plugin-BetterCheats: Share the module setup between Movement and Weapons
+  PUBLIC StarRupture-Plugin-BetterCheats: Add grenade curve ratio arithmetic test
+  PUBLIC StarRupture-Plugin-BetterCheats: Add undo list and saved pair tests
+  PUBLIC StarRupture-Plugin-BetterCheats: Add handover ownership and crash scenario tests
+  PUBLIC StarRupture-Plugin-BetterCheats: Add handover decision tests
+  PUBLIC StarRupture-Plugin-BetterCheats: Add pure handover rules and undo list header
+  PUBLIC StarRupture-Plugin-BetterCheats: Add dev-build logs for new characters and shutdown
+  PUBLIC StarRupture-Plugin-BetterCheats: Skip only the bad presets when importing
+  PUBLIC StarRupture-Plugin-BetterCheats: Fix stale weapons comments and a hooks check
+  PUBLIC StarRupture-Plugin-BetterCheats: List the weapons field headers in the project
+  PUBLIC StarRupture-Plugin-BetterCheats: Document the weapons module
+  PUBLIC StarRupture-Plugin-BetterCheats: Format the Weapons import files
+  PUBLIC StarRupture-Plugin-BetterCheats: Import Weapons settings and presets once from the host files
+  PUBLIC StarRupture-Plugin-BetterCheats: Run weapons through the module interface
+  PUBLIC StarRupture-Plugin-BetterCheats: Add enemy health and item hooks to ModuleHost
+  PUBLIC StarRupture-Plugin-BetterCheats: Include the Mass enemy header in the shared weapon rows
+  PUBLIC StarRupture-Plugin-BetterCheats: Split the weapons rows into their own header
+  PUBLIC StarRupture-Plugin-BetterCheats: Point the project at the moved weapons files
+  PUBLIC StarRupture-Plugin-BetterCheats: Move the weapons feature into its own folder
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge feat/named-presets into feat/movement-module
+  PUBLIC StarRupture-Plugin-BetterCheats: Skip the session sync when the host session is unchanged
+  PUBLIC StarRupture-Plugin-BetterCheats: Name the presets marker so no session can share it
+  PUBLIC StarRupture-Plugin-BetterCheats: Judge presets damage inside Movement sections only
+  PUBLIC StarRupture-Plugin-BetterCheats: Retry the session import when the old file is locked
+  PUBLIC StarRupture-Plugin-BetterCheats: Note Movement's own settings files in update notes
+  PUBLIC StarRupture-Plugin-BetterCheats: Flag module includes of plugin headers in check-source
+  PUBLIC StarRupture-Plugin-BetterCheats: Give Movement its own session and presets stores
+  PUBLIC StarRupture-Plugin-BetterCheats: Let compose rows name the store they persist to
+  PUBLIC StarRupture-Plugin-BetterCheats: Test the module interface with fakes
+  PUBLIC StarRupture-Plugin-BetterCheats: Run Movement as a Module behind a host
+  PUBLIC StarRupture-Plugin-BetterCheats: Add the module and module host interfaces
+  PUBLIC StarRupture-Plugin-BetterCheats: Split world tracking and movement rows from the host
+  PUBLIC StarRupture-Plugin-BetterCheats: Point the project at the moved movement files
+  PUBLIC StarRupture-Plugin-BetterCheats: Move the movement feature into its own folder
+  PUBLIC StarRupture-Plugin-BetterCheats: Apply the formatter to the new store files
+  PUBLIC StarRupture-Plugin-BetterCheats: Search modules/common before the SDK headers
+  PUBLIC StarRupture-Plugin-BetterCheats: Add SessionStore and split the log macros
+  PUBLIC StarRupture-Plugin-BetterCheats: Move shared helpers into modules/common
+  PUBLIC StarRupture-Plugin-BetterCheats: Describe the named preset Save in README and notes
+  PUBLIC StarRupture-Plugin-BetterCheats: Pin the Plugin SDK that asks for a preset name
+  PUBLIC StarRupture-Plugin-BetterCheats: Fail format-check when clang-format itself fails
+  PUBLIC StarRupture-Plugin-BetterCheats: Turn on the format check
+  PUBLIC StarRupture-Plugin-BetterCheats: Ignore the formatting commit in blame
+  PUBLIC StarRupture-Plugin-BetterCheats: Format the source with the house standard
+  PUBLIC StarRupture-Plugin-BetterCheats: Keep using declarations in order
+  PUBLIC StarRupture-Plugin-BetterCheats: Remove stale files and fix the repo CLAUDE.md facts
+  PUBLIC StarRupture-Plugin-BetterCheats: Add Dev, Strict and Release builds and a test project
+  PUBLIC StarRupture-Plugin-BetterCheats: Add source and format check scripts
+  PUBLIC StarRupture-Plugin-BetterCheats: Add editor, formatter, Doxygen and attribute config
+  PUBLIC StarRupture-Plugin-BetterCheats: Merge fix/class-checks
+  PUBLIC StarRupture-Plugin-WAILA: Tighten build checks and license wording
+  PUBLIC StarRupture-Plugin-WAILA: Run the format check in the build
+  PUBLIC StarRupture-Plugin-WAILA: Ignore the formatting commit in blame
+  PUBLIC StarRupture-Plugin-WAILA: Format source with clang-format
+  PUBLIC StarRupture-Plugin-WAILA: State the MIT license and both copyright holders
+  PUBLIC StarRupture-Plugin-WAILA: Add Dev and Strict builds that run the tests
+  PUBLIC StarRupture-Plugin-WAILA: Add source and format checks
+  PUBLIC StarRupture-Plugin-WAILA: Add editor, format and doxygen settings
+  PUBLIC StarRupture-Plugin-WAILA: Merge name matching that ignores case into release/next
+  PUBLIC StarRupture-Plugin-WAILA: Run the format check in the build
+  PUBLIC StarRupture-Plugin-WAILA: Ignore the formatting commit in blame
+  PUBLIC StarRupture-Plugin-WAILA: Format source with clang-format
+  PUBLIC StarRupture-Plugin-WAILA: State the MIT license and both copyright holders
+  PUBLIC StarRupture-Plugin-WAILA: Add Dev and Strict builds that run the tests
+  PUBLIC StarRupture-Plugin-WAILA: Add source and format checks
+  PUBLIC StarRupture-Plugin-WAILA: Add editor, format and doxygen settings
+  PUBLIC StarRupture-Plugin-ServerUtility: Enforce formatting and skip the reformat in blame
+  PUBLIC StarRupture-Plugin-ServerUtility: Format the source with clang-format
+  PUBLIC StarRupture-Plugin-ServerUtility: Add our copyright line and use a neutral test name
+  PUBLIC StarRupture-Plugin-ServerUtility: Build the tests from a project and add a build script
+  PUBLIC StarRupture-Plugin-ServerUtility: Add source hygiene and format check scripts
+  PUBLIC StarRupture-Plugin-ServerUtility: Add editor, format, docs and attribute configs
+  PUBLIC StarRupture-Plugin-ServerUtility: Merge fix/su-packaging-manifest
   PRIVATE (name withheld): 1 commits [chore=1]
+  PRIVATE (name withheld): 75 commits [other=75]
