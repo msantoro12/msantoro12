@@ -142,7 +142,7 @@ const today = now.slice(0, 10);
 
 // A fake GitHub that honours the author filter, the branch and the token.
 // commits: repo -> [{ ref, author: 'someone' | email | 'upstream', message, date }]
-function payload({ projects: named, list, commits = {}, activity = {}, readable, userId = 4242, orgToken = '' }) {
+function payload({ projects: named, list, commits = {}, activity = {}, readable, userId = 4242, orgToken = '', prose }) {
   const dir = mkdtempSync(join(tmpdir(), 'digest-payload-'));
   try {
     mkdirSync(join(dir, 'scripts'));
@@ -177,19 +177,22 @@ globalThis.fetch = async (url, init) => {
 };
 `,
     );
+    if (prose) writeFileSync(join(dir, 'prose.md'), prose);
     const r = spawnSync(process.execPath, ['--import', pathToFileURL(fake).href, script], {
       encoding: 'utf8',
       windowsHide: true,
       env: {
         ...process.env,
+        DRY_RUN: '1',
+        DISCORD_WEBHOOK_URL: '',
         GH_READ_TOKEN: 'read',
         GH_PUBLIC_TOKEN: '',
         GH_ORG_TOKEN: orgToken,
         GH_USER: 'someone',
         DIGEST_DAYS: '5',
-        PAYLOAD_ONLY: '1',
+        PAYLOAD_ONLY: prose ? '' : '1',
         PAYLOAD_FILE: '',
-        DIGEST_PROSE_FILE: '',
+        DIGEST_PROSE_FILE: prose ? join(dir, 'prose.md') : '',
         GITHUB_ACTIONS: '',
       },
     });
@@ -296,6 +299,8 @@ const SENSITIVE = [
   'fix: HMAC compare', 'fix: bypassed gate', 'fix: leaky handle', 'fix: vulnerability', 'fix: exploitable path',
   'fix: CVE note', 'feat: billing', 'feat: pricing table', 'chore: add testers', 'fix: PII in log',
   'feat: emails', 'fix: Firestore query', 'feat: schema', 'chore: migrations',
+  'fix: unauthenticated call', 'fix: unauthorized page', 'fix: reauth loop', 'fix: APIKey load', 'fix: JWTToken expiry',
+  'fix: IAMRole grant',
 ];
 const HARMLESS = ['feat: keyboard shortcuts', 'docs: author notes', 'docs: authored guide', 'feat: monkey sprite', 'fix: design index'];
 
@@ -326,6 +331,22 @@ test('"from" holds back earlier commits, and a bad date holds back all', () => {
     const bad = dev({ from }, messages);
     assert.deepEqual(bad.lines, [], `from=${from}`);
     assert.match(bad.stdout, /Held back 2 commit/);
+  }
+});
+
+test('held-back subjects are part of the private corpus for the gate', () => {
+  const prose = [0, 1, 2, 3, 4].map((i) => `**${day(i)}** ${i ? 'Quiet.' : 'A walrus crossed a meadow and met a pelican.'}`);
+  const r = dev({ inDevelopment: true }, ['fix(auth): walrus meadow pelican'], { prose: prose.join('\n\n') });
+  assert.equal(r.status, 1, r.stdout);
+  assert.match(r.stderr, /private/);
+});
+
+test('a mistyped field holds back the whole repo', () => {
+  for (const fields of [{ indevelopment: true }, { form: '2027-01-01' }]) {
+    const r = dev(fields, ['feat: plain']);
+    assert.deepEqual(r.lines, [], r.stderr);
+    assert.match(r.stdout, /Unknown field/);
+    assert.match(r.stdout, /Held back 1 commit/);
   }
 });
 

@@ -10,8 +10,8 @@ reported by name (see [Released private projects](#released-private-projects)).
 
 The run is split into three steps, each its own trust boundary:
 
-1. **`PAYLOAD_FILE=<path> node scripts/build-digest.mjs`** — a GitHub Action, holding the one
-   read-only GitHub token, gathers commit activity and writes a payload: the prompt
+1. **`PAYLOAD_FILE=<path> node scripts/build-digest.mjs`** — a GitHub Action, holding
+   read-only GitHub tokens, gathers commit activity and writes a payload: the prompt
    instructions plus data that is already split (public commit subjects, private repos as
    counts and a conventional-commit type histogram only). It exits without writing anything
    else.
@@ -48,7 +48,7 @@ locally (below) to see the detail.
 
 ## Setup
 
-**One fine-grained, read-only token**, named `PROFILE_READ_TOKEN`. Settings → Developer
+**The main token** is fine-grained and read-only, named `PROFILE_READ_TOKEN`. Settings → Developer
 settings → Personal access tokens → Fine-grained tokens.
 
 - **Permissions:** Contents: Read-only (Metadata comes with it). Nothing else — no write
@@ -56,7 +56,7 @@ settings → Personal access tokens → Fine-grained tokens.
 - **Repository access** decides whose private work gets counted. *All repositories* counts
   every private repo the token's **owner** has. A token owned by your personal account can
   count your personal private repos but not an organisation's private ones — those would
-  need a token owned by that org.
+  need a token owned by that org (see `PROFILE_ORG_READ_TOKEN` below).
 - **Public repos need no grant.** GitHub lets every token read every public repository, so
   the GoodStuffSoftware public repos are covered regardless.
 - Expiry is your call. A token with an expiry date fails loudly when it lapses; one without
@@ -64,7 +64,7 @@ settings → Personal access tokens → Fine-grained tokens.
 
 The run lists every repo the token can see, and also asks for each repo named in
 `projects.json` directly, in case the listing misses org repos. A named repo it cannot see,
-or one whose commits it cannot read, raises a warning in the run summary instead of quietly
+or one whose commits it cannot read, fails the run instead of quietly
 disappearing. If it can see nothing at all, the run fails rather than publishing an empty
 week.
 
@@ -144,8 +144,8 @@ count as public vocabulary for the gate, even in a week with no push to it. The 
 
 ## Released private projects
 
-Some private repos are shipped products whose work is fine to talk about — the source stays
-private, the product does not. Mark one with `"released": true` in `scripts/projects.json`
+Some private repos hold work that is fine to talk about, such as a shipped product: the
+source stays private, the work does not. Mark one with `"released": true` in `scripts/projects.json`
 and the digest reports it **exactly like a public repo**: its `label` (or the repo name) and
 its commit subjects go into the payload, its subjects are left out of the private canary
 corpus, it no longer counts as a `[REDACTED]` repo, and its label words count as public
@@ -184,7 +184,8 @@ Check, HMAC, bypass\*, leak\*, vulnerab\*, exploit\*, CVE, billing, pricing, tes
 email(s), Firestore, schema(s), migration(s). A `*` matches any ending. Case is ignored.
 
 **The filter has limits.** It matches words, so a sensitive subject worded any other way goes
-through. Misspell a field name and it is ignored. Check the payload (below) before and after
+through. A released private entry with a field this script does not know (a typo, say) holds
+back every commit of that repo. Check the payload (below) before and after
 turning a project on.
 
 A held-back subject is treated like a private one by the gate. The log shows only how many

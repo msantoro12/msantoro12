@@ -140,12 +140,17 @@ const HOLD_BACK = new RegExp(
     '(?:security|rules?|admins?|sign[\\s_-]?ins?|logins?|tokens?|secrets?|permissions?|' +
     'credentials?|keys?|iam|app[\\s_-]?checks?|hmac|cves?|billing|pricing|testers?|pii|' +
     'e-?mails?|firestore|schemas?|migrations?)(?![a-z])|' +
-    'impersonat|o?auth(?!or(?:s|ed|ing|ship)?(?![a-z]))|bypass|leak|vulnerab|exploit)',
+    'impersonat|(?:un|re|de|pre|non?)?o?auth(?!or(?:s|ed|ing|ship)?(?![a-z]))|bypass|leak|vulnerab|exploit)',
   'i',
 );
-// Also tested with camelCase split apart, so "apiKey" and "AdminPanel" are caught.
-const holdsBack = (subject) =>
-  HOLD_BACK.test(subject) || HOLD_BACK.test(subject.replace(/([a-z])([A-Z])/g, '$1 $2'));
+// Also tested with camelCase split apart, so "apiKey", "APIKey" and "IAMRole" are caught.
+const splitCase = (s) =>
+  s.replace(/([a-z0-9])([A-Z])/g, '$1 $2').replace(/([A-Z])([A-Z][a-z])/g, '$1 $2');
+const holdsBack = (subject) => HOLD_BACK.test(subject) || HOLD_BACK.test(splitCase(subject));
+
+// The fields a released private entry may carry. Any other is probably a mistyped
+// "from" or "inDevelopment", which would otherwise publish what it meant to hold back.
+const ENTRY_FIELDS = new Set(['label', 'blurb', 'link', 'private', 'released', 'from', 'inDevelopment']);
 
 // A real calendar date written YYYY-MM-DD.
 const isDate = (v) =>
@@ -287,6 +292,10 @@ for (const repo of repos) {
   const inDevelopment =
     released?.inDevelopment !== undefined && released.inDevelopment !== false;
   const from = released?.from;
+  const unknownField = released && Object.keys(released).some((k) => !ENTRY_FIELDS.has(k));
+  if (unknownField) {
+    console.log(`::warning title=Unknown field::The projects.json entry for ${repo.full_name} has a field this script does not know, so all its commits are held back.`);
+  }
   const shownAs = inDevelopment ? `${label} (in development)` : label;
   if (repo.private && isPublic) publicNames.push(shownAs, repo.name);
 
@@ -327,7 +336,7 @@ for (const repo of repos) {
             // Only the owner's OWN commits. A fork carries its upstream's history:
             // forking a maintainer's repo put that maintainer's commits into this digest
             // as if they were the owner's work.
-            `/repos/${repo.full_name}/commits?sha=${ref}&since=${since.toISOString()}&author=${encodeURIComponent(author)}&per_page=100&page=${page}`,
+            `/repos/${repo.full_name}/commits?sha=${encodeURIComponent(ref)}&since=${since.toISOString()}&author=${encodeURIComponent(author)}&per_page=100&page=${page}`,
             token,
           );
         } catch (err) {
@@ -364,6 +373,7 @@ for (const repo of repos) {
       hist.set(type, (hist.get(type) ?? 0) + 1);
       bucket.private.set(repo.full_name, hist);
     } else if (
+      unknownField ||
       (from !== undefined && !(isDate(from) && key >= from)) ||
       (inDevelopment && holdsBack(subject))
     ) {
