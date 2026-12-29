@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "days": 5,
-  "commitsToday": 2,
-  "commitsInWindow": 87,
-  "headline": "2 commits today",
-  "prose": "**Mon 28 Dec** — One merge in starrupture-ci: a feature branch for keying FName lookups by wide string.\n\n**Sun 27 Dec** — starrupture-ci mostly hardened: layout outage and pinning fixes, download retries, better client-check annotations, and a game client update landed. `[REDACTED]` got one chore.\n\n**Sat 26 Dec** — Housekeeping across Agent Plugins and GSS Stats: stray files, generic example names, routine placeholders. Star Rupture Planner took a small fix. `[REDACTED]` ran to 27 commits, mostly uncategorised.\n\n**Fri 25 Dec** — Entirely `[REDACTED]`: 44 commits, nearly all uncategorised, with a thin seam of features, tests, fixes and chores. The holiday was observed loosely.\n\n**Thu 24 Dec** — One chore in `[REDACTED]`. Restraint, or wrapping paper."
+  "commitsToday": 79,
+  "commitsInWindow": 507,
+  "headline": "79 commits today",
+  "prose": "**Tue 29 Dec** — Two small key-handling corrections: StarRupture-Plugin-BetterDrone stops declaring the loader's own drone mode, and StarRupture-ModLoader moves the key block when no registration matches.\n\n**Mon 28 Dec** — StarRupture-ModLoader gained key modes, key hold-back and a Keys page grouped by key; the SDK, CameraControls and BetterDrone followed. Lighter traffic in `[REDACTED]`: five commits.\n\n**Sun 27 Dec** — BetterCheats moved its movement and weapon handovers onto a shared undo list, amid much branch merging. ModLoader added a Keys tab and declared keys. `[REDACTED]`: nine commits.\n\n**Sat 26 Dec** — Agent Plugins got session-sync working with the newest desktop app; Star Rupture Planner and GSS Stats got housekeeping. `[REDACTED]` took twenty-seven commits, mostly untyped.\n\n**Fri 25 Dec** — Best Sudoku stopped stacking dialogs over its pause screen and shipped a release. Agent Plugins taught session-sync to trim idle chats. `[REDACTED]`: forty-four commits. Festive."
 }

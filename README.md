@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Mon 28 Dec** — One merge in starrupture-ci: a feature branch for keying FName lookups by wide string.
+**Tue 29 Dec** — Two small key-handling corrections: StarRupture-Plugin-BetterDrone stops declaring the loader's own drone mode, and StarRupture-ModLoader moves the key block when no registration matches.
 
-**Sun 27 Dec** — starrupture-ci mostly hardened: layout outage and pinning fixes, download retries, better client-check annotations, and a game client update landed. `[REDACTED]` got one chore.
+**Mon 28 Dec** — StarRupture-ModLoader gained key modes, key hold-back and a Keys page grouped by key; the SDK, CameraControls and BetterDrone followed. Lighter traffic in `[REDACTED]`: five commits.
 
-**Sat 26 Dec** — Housekeeping across Agent Plugins and GSS Stats: stray files, generic example names, routine placeholders. Star Rupture Planner took a small fix. `[REDACTED]` ran to 27 commits, mostly uncategorised.
+**Sun 27 Dec** — BetterCheats moved its movement and weapon handovers onto a shared undo list, amid much branch merging. ModLoader added a Keys tab and declared keys. `[REDACTED]`: nine commits.
 
-**Fri 25 Dec** — Entirely `[REDACTED]`: 44 commits, nearly all uncategorised, with a thin seam of features, tests, fixes and chores. The holiday was observed loosely.
+**Sat 26 Dec** — Agent Plugins got session-sync working with the newest desktop app; Star Rupture Planner and GSS Stats got housekeeping. `[REDACTED]` took twenty-seven commits, mostly untyped.
 
-**Thu 24 Dec** — One chore in `[REDACTED]`. Restraint, or wrapping paper.
+**Fri 25 Dec** — Best Sudoku stopped stacking dialogs over its pause screen and shipped a release. Agent Plugins taught session-sync to trim idle chats. `[REDACTED]`: forty-four commits. Festive.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 projects chosen to be named, contribute a commit count and nothing else, so it has no
