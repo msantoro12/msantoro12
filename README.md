@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Tue 29 Dec** — Two small key-handling corrections: StarRupture-Plugin-BetterDrone stops declaring the loader's own drone mode, and StarRupture-ModLoader moves the key block when no registration matches.
+**Wed 30 Dec** — A log-macro sweep through Compass, RuptureTimer, BetterSaving and BetterLoading, wrapping each in do/while so `else` binds where it looks like it should. `[REDACTED]` took 14 commits.
 
-**Mon 28 Dec** — StarRupture-ModLoader gained key modes, key hold-back and a Keys page grouped by key; the SDK, CameraControls and BetterDrone followed. Lighter traffic in `[REDACTED]`: five commits.
+**Tue 29 Dec** — Best Sudoku shipped technique-teaching hints. The log-macro fix reached the plugin SDK and more plugins; ModLoader and BetterDrone got key-handling corrections. `[REDACTED]` carried 50 commits, nearly all unclassified.
 
-**Sun 27 Dec** — BetterCheats moved its movement and weapon handovers onto a shared undo list, amid much branch merging. ModLoader added a Keys tab and declared keys. `[REDACTED]`: nine commits.
+**Mon 28 Dec** — Key modes for StarRupture: ModLoader can now scope or hold back a declared key and group its Keys page by key. SDK docs, BetterDrone and CameraControls followed. `[REDACTED]` barely stirred.
 
-**Sat 26 Dec** — Agent Plugins got session-sync working with the newest desktop app; Star Rupture Planner and GSS Stats got housekeeping. `[REDACTED]` took twenty-seven commits, mostly untyped.
+**Sun 27 Dec** — ModLoader gained a Keys tab and the SDK a way to declare key use. BetterCheats spent the day merging and hardening: undo lists, settings handover, movement and weapon fixes. `[REDACTED]`, 9 commits.
 
-**Fri 25 Dec** — Best Sudoku stopped stacking dialogs over its pause screen and shipped a release. Agent Plugins taught session-sync to trim idle chats. `[REDACTED]`: forty-four commits. Festive.
+**Sat 26 Dec** — Mostly landing: session-sync in Agent Plugins now works with the newer desktop app, and several repos shed stray files and machine-specific details. `[REDACTED]` logged 27 commits.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 projects chosen to be named, contribute a commit count and nothing else, so it has no
