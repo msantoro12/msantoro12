@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "days": 5,
-  "commitsToday": 20,
-  "commitsInWindow": 394,
-  "headline": "20 commits today",
-  "prose": "**Wed 30 Dec** — A log-macro sweep through Compass, RuptureTimer, BetterSaving and BetterLoading, wrapping each in do/while so `else` binds where it looks like it should. `[REDACTED]` took 14 commits.\n\n**Tue 29 Dec** — Best Sudoku shipped technique-teaching hints. The log-macro fix reached the plugin SDK and more plugins; ModLoader and BetterDrone got key-handling corrections. `[REDACTED]` carried 50 commits, nearly all unclassified.\n\n**Mon 28 Dec** — Key modes for StarRupture: ModLoader can now scope or hold back a declared key and group its Keys page by key. SDK docs, BetterDrone and CameraControls followed. `[REDACTED]` barely stirred.\n\n**Sun 27 Dec** — ModLoader gained a Keys tab and the SDK a way to declare key use. BetterCheats spent the day merging and hardening: undo lists, settings handover, movement and weapon fixes. `[REDACTED]`, 9 commits.\n\n**Sat 26 Dec** — Mostly landing: session-sync in Agent Plugins now works with the newer desktop app, and several repos shed stray files and machine-specific details. `[REDACTED]` logged 27 commits."
+  "commitsToday": 1,
+  "commitsInWindow": 343,
+  "headline": "1 commits today",
+  "prose": "**Thu 31 Dec** — No commits. Every repository will be seeing out the year exactly as it was left.\n\n**Wed 30 Dec** — Compass, RuptureTimer, BetterSaving and BetterLoading got log macros wrapped in do/while, so a following else binds correctly. Elsewhere, `[REDACTED]` took fifteen commits, nearly all uncategorised.\n\n**Tue 29 Dec** — Best Sudoku merged and released technique-teaching hints. The log macro wrapping reached the StarRupture SDK and others. `[REDACTED]` logged fifty commits, mostly uncategorised, so the quieter half was public.\n\n**Mon 28 Dec** — StarRupture ModLoader gained key modes, key hold-back and a Keys page grouped by key. BetterDrone and CameraControls adopted them; the SDK documented them. `[REDACTED]` idled along with five commits.\n\n**Sun 27 Dec** — A landing day: ModLoader merged a release and added a Keys tab, BetterCheats moved its handovers onto a shared undo list through many branch merges, and CI learned to retry loader downloads. `[REDACTED]`: nine commits."
 }
