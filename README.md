@@ -10,15 +10,15 @@ software at enterprise scale, now building things I actually want to use.
 
 ### What I'm working on
 
-**Thu 31 Dec** — No commits. Every repository will be seeing out the year exactly as it was left.
+**Fri 1 Jan** — Agent Templates: release merges all the way down. Looser guards where they misfired, quieter weekly scout reporting, and fitted weights from mixed model generations are now proposed rather than written.
 
-**Wed 30 Dec** — Compass, RuptureTimer, BetterSaving and BetterLoading got log macros wrapped in do/while, so a following else binds correctly. Elsewhere, `[REDACTED]` took fifteen commits, nearly all uncategorised.
+**Thu 31 Dec** — One chore commit in `[REDACTED]`. Every public repository was left exactly as found, which is its own kind of discipline.
 
-**Tue 29 Dec** — Best Sudoku merged and released technique-teaching hints. The log macro wrapping reached the StarRupture SDK and others. `[REDACTED]` logged fifty commits, mostly uncategorised, so the quieter half was public.
+**Wed 30 Dec** — The StarRupture plugins got log macros wrapped in do/while, so else binds properly. Elsewhere, `[REDACTED]` took a steadier run of commits plus a lone chore.
 
-**Mon 28 Dec** — StarRupture ModLoader gained key modes, key hold-back and a Keys page grouped by key. BetterDrone and CameraControls adopted them; the SDK documented them. `[REDACTED]` idled along with five commits.
+**Tue 29 Dec** — A landing day. Best Sudoku released technique-teaching hints, Agent Plugins finished a session-sync changelog, the log-macro wrapping began across StarRupture, and `[REDACTED]` was busy underneath.
 
-**Sun 27 Dec** — A landing day: ModLoader merged a release and added a Keys tab, BetterCheats moved its handovers onto a shared undo list through many branch merges, and CI learned to retry loader downloads. `[REDACTED]`: nine commits.
+**Mon 28 Dec** — StarRupture keys, end to end: ModLoader gained key modes, hold-back and a grouped Keys page, with the SDK documented and BetterDrone and CameraControls declaring their keys to match.
 
 <sub>Written daily by a model from commit metadata. Private repositories, other than
 projects chosen to be named, contribute a commit count and nothing else, so it has no
